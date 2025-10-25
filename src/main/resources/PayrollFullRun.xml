@@ -1,0 +1,9 @@
+<suite name="Payroll Run Regression Suite" verbose="5" >
+    <suite-files>
+        <suite-file path="PayrollRunForTX.xml"/>
+        <suite-file path="PayrollRunForVA.xml"/>
+         <suite-file path="PayrollRunForFL.xml"/>
+        
+        
+    </suite-files>
+</suite>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<parameter name="Environment" value="phix1301" />
+	<parameter name="browser" value="chrome"></parameter>
+	<listeners>
+	<listener class-name="uzio.phix.listeners.EnvReaderListener"></listener>
+	</listeners>
+		<test name="Creating New employer and Uzio Payroll Access For Virgina State">
+	<classes>
+	<class name="uzio.phix.testScripts.VANewERCreationTest" />
+	</classes>	
+	</test>
+	<test name="Adding VA state EE By census Upload">
+	<classes>
+	 <class name="uzio.phix.testScripts.AddEmployeeByCensusUploadForVATest" />
+	</classes>
+	
+	
+	</test>
+	<test name="Enter payroll setup except prior payroll For Virgina">
+		<classes>
+			<class name="uzio.phix.testScripts.EmployerPayrollSetupForVA">
+				<methods>
+					<exclude name="priorPayrollSetup" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name = "Approve from CSR For Virgina">
+		<classes>
+			<class name="uzio.phix.testScripts.CSRFlow">
+				<methods>
+					<exclude name="CSREmployerPayrollAccess" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Enter prior payroll setup For Virgina">
+		<classes>
+			<class name="uzio.phix.testScripts.PayrollApproveTest">
+				<methods>
+					<include name="priorPayrollSetup" />
+				</methods>
+			</class>
+		</classes>
+	</test> 
+	
+	<test name="Approve payroll">
+		<classes>
+			<class name="uzio.phix.testScripts.PayrollApproveTest" />
+		</classes>
+	</test> 
+	
+	<test name="Payroll Custom Report">
+	<classes>
+			<class name="uzio.phix.testScripts.PayrollCustomReportTest" />
+			
+			
+	</classes>
+	</test>
+	
+		<test name="HR Custom Report">
+	<classes>
+			<class name="uzio.phix.testScripts.CustomeReportTest" />
+			
+			
+	</classes>
+	</test>
+	
+	
+</suite> <!-- Suite -->
+ 

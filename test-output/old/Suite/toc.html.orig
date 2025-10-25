@@ -1,0 +1,100 @@
+<html>
+<head>
+<title>Results for Suite</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<h3><p align="center">Results for<br/><em>Suite</em></p></h3>
+<table border='1' width='100%'>
+<tr valign='top'>
+<<<<<<< HEAD
+<td>1 test</td>
+<td><a target='mainFrame' href='classes.html'>2 classes</a></td>
+<td>2 methods:<br/>
+&nbsp;&nbsp;<a target='mainFrame' href='methods.html'>chronological</a><br/>
+&nbsp;&nbsp;<a target='mainFrame' href='methods-alphabetical.html'>alphabetical</a><br/>
+&nbsp;&nbsp;<a target='mainFrame' href='methods-not-run.html'>not run (2)</a></td>
+=======
+<td>8 tests</td>
+<td><a target='mainFrame' href='classes.html'>19 classes</a></td>
+<td>24 methods:<br/>
+&nbsp;&nbsp;<a target='mainFrame' href='methods.html'>chronological</a><br/>
+&nbsp;&nbsp;<a target='mainFrame' href='methods-alphabetical.html'>alphabetical</a><br/>
+&nbsp;&nbsp;<a target='mainFrame' href='methods-not-run.html'>not run (31)</a></td>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+</tr>
+<tr>
+<td><a target='mainFrame' href='groups.html'>0 group</a></td>
+<td><a target='mainFrame' href='reporter-output.html'>reporter output</a></td>
+<td><a target='mainFrame' href='testng.xml.html'>testng.xml</a></td>
+</tr></table>
+<table width='100%' class='test-passed'>
+<tr><td>
+<<<<<<< HEAD
+<table style='width: 100%'><tr><td valign='top'>Enter prior payroll setup (2/0/0)</td><td valign='top' align='right'>
+  <a href='Enter prior payroll setup.html' target='mainFrame'>Results</a>
+=======
+<table style='width: 100%'><tr><td valign='top'>Add New Hire ,Verify NACHA File And Verify Supplement Flat Rate And Taxable Wage And Run Second Paycheck (5/0/0)</td><td valign='top' align='right'>
+  <a href='Add New Hire ,Verify NACHA File And Verify Supplement Flat Rate And Taxable Wage And Run Second Paycheck.html' target='mainFrame'>Results</a>
+</td></tr></table>
+</td></tr><p/>
+</table>
+
+<table width='100%' class='test-passed'>
+<tr><td>
+<table style='width: 100%'><tr><td valign='top'>Adding CO state EE By census Upload (1/0/0)</td><td valign='top' align='right'>
+  <a href='Adding CO state EE By census Upload.html' target='mainFrame'>Results</a>
+</td></tr></table>
+</td></tr><p/>
+</table>
+
+<table width='100%' class='test-passed'>
+<tr><td>
+<table style='width: 100%'><tr><td valign='top'>Approve from CSR (1/0/0)</td><td valign='top' align='right'>
+  <a href='Approve from CSR.html' target='mainFrame'>Results</a>
+</td></tr></table>
+</td></tr><p/>
+</table>
+
+<table width='100%' class='test-passed'>
+<tr><td>
+<table style='width: 100%'><tr><td valign='top'>Creating New employer and Uzio Payroll Access For CO State (1/0/0)</td><td valign='top' align='right'>
+  <a href='Creating New employer and Uzio Payroll Access For CO State.html' target='mainFrame'>Results</a>
+</td></tr></table>
+</td></tr><p/>
+</table>
+
+<table width='100%' class='test-passed'>
+<tr><td>
+<table style='width: 100%'><tr><td valign='top'>Enter payroll setup except prior payroll (5/0/0)</td><td valign='top' align='right'>
+  <a href='Enter payroll setup except prior payroll.html' target='mainFrame'>Results</a>
+</td></tr></table>
+</td></tr><p/>
+</table>
+
+<table width='100%' class='test-passed'>
+<tr><td>
+<table style='width: 100%'><tr><td valign='top'>Enter prior payroll setup (1/0/0)</td><td valign='top' align='right'>
+  <a href='Enter prior payroll setup.html' target='mainFrame'>Results</a>
+</td></tr></table>
+</td></tr><p/>
+</table>
+
+<table width='100%' class='test-passed'>
+<tr><td>
+<table style='width: 100%'><tr><td valign='top'>Modify Employee State And Federal Tax Exemption And Run Third Paycheck (2/0/0)</td><td valign='top' align='right'>
+  <a href='Modify Employee State And Federal Tax Exemption And Run Third Paycheck.html' target='mainFrame'>Results</a>
+</td></tr></table>
+</td></tr><p/>
+</table>
+
+<table width='100%' class='test-passed'>
+<tr><td>
+<table style='width: 100%'><tr><td valign='top'>Modify Grid And Verify Payroll Run Grid (8/0/0)</td><td valign='top' align='right'>
+  <a href='Modify Grid And Verify Payroll Run Grid.html' target='mainFrame'>Results</a>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+</td></tr></table>
+</td></tr><p/>
+</table>
+</body></html>

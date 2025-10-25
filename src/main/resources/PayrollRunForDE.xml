@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<parameter name="Environment" value="uat" />
+	<parameter name="browser" value="chrome"></parameter>
+	<listeners>
+	<listener class-name="uzio.phix.listeners.EnvReaderListener"></listener>
+	</listeners>
+	
+	<test name="Creating New employer and Uzio Payroll Access For DE State">
+	<classes>
+	<class name="uzio.phix.testScripts.DENewERCreationTest" />
+	</classes>	
+	</test>
+	<test name="Adding DE state EE By census Upload">
+	<classes>
+	 <class name="uzio.phix.testScripts.AddEmployeeByCensusUploadForDETest" />
+	</classes>
+	
+	
+	</test>
+	<test name="Enter payroll setup except prior payroll for DE">
+		<classes>
+			<class name="uzio.phix.testScripts.EmployerPayrollSetupForDE">
+				<methods>
+					<exclude name="priorPayrollSetup" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name = "Approve from CSR for DE">
+		<classes>
+			<class name="uzio.phix.testScripts.CSRFlow">
+				<methods>
+					<exclude name="CSREmployerPayrollAccess" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Enter prior payroll setup for DE">
+		<classes>
+			<class name="uzio.phix.testScripts.EmployerPayrollSetupForDE">
+				<methods>
+					<include name="priorPayrollSetup" />
+				</methods>
+			</class>
+		</classes>
+	</test> 
+	
+	<test name="Modify Grid And Verify Payroll Run Grid for DE">
+	<classes>
+	      
+	        <class name="uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest" />
+			<class name="uzio.phix.testScripts.PayrollEEContributionAndDeductionTest" />
+			<class name="uzio.phix.testScripts.PayrollEEChangeFITTest" />
+			<class name="uzio.phix.testScripts.PayrollCLLevelEarningTest" />
+			<class name="uzio.phix.testScripts.PayrollRunGridVerificationDETest" />
+			<class name="uzio.phix.testScripts.PayrollRunIndividualEEGridDETest" />
+	        <class name="uzio.phix.testScripts.PayrollApproveAndLastPayrollDETest" />
+			<class name="uzio.phix.testScripts.TerminateEETest" />
+	</classes>
+	</test>
+	<test name="Add New Hire ,Verify NACHA File And Verify Supplement Flat Rate And Taxable Wage And Run Second Paycheck for DE">
+	<classes>
+	
+	        <class name="uzio.phix.testScripts.AddNewHireEEDETest" />
+			<class name="uzio.phix.testScripts.NewHirePayrollSaveTest" />
+			<class name="uzio.phix.testScripts.SupplementFlatRateTaxableWageDETest" />
+			<class name="uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest" />
+	</classes>
+	</test>
+	
+	<test name="Modify Employee State And Federal Tax Exemption And Run Third Paycheck for DE">
+	
+	<classes>
+	
+			<class name="uzio.phix.testScripts.PayrollERLevelExemptionDETest" />
+			<class name="uzio.phix.testScripts.PayrollERLevelFITExemptionDETest" />
+			<class name="uzio.phix.testScripts.PayrollApproveForThirdPayCheckDETest" />
+	
+	
+	</classes>
+	</test>
+	
+	<test name="Run Special Payroll and checking only flows in UI for DE ">
+	
+	<classes>
+			 <class name="uzio.phix.testScripts.SpecialPayrollRunTest" />
+	
+	</classes>
+	</test>
+	
+	<test name="Run Adjustment Payroll and checking only flows in UI for DE  ">
+	
+	<classes>
+			 <class name="uzio.phix.testScripts.AdjustmentPayrollRunTest" />
+	
+	</classes>
+	</test>
+	<test name="Payroll Report download and Validations for DE">
+	
+	<classes>
+			 <class name="uzio.phix.testScripts.PayrollDownloadAllReportTest" />
+	
+	</classes>
+	</test>
+	
+</suite> <!-- Suite -->
+ 

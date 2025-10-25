@@ -1,0 +1,5 @@
+<<<<<<< HEAD
+[SuiteResult context=Modify Grid And Verify Payroll Run Grid][SuiteResult context=Add New Hire ,Verify NACHA File And Verify Supplement Flat Rate And Taxable Wage And Run Second Paycheck][SuiteResult context=Modify Employee State And Federal Tax Exemption And Run Third Paycheck]
+=======
+[SuiteResult context=Creating New employer and Uzio Payroll Access For CO State][SuiteResult context=Adding CO state EE By census Upload][SuiteResult context=Enter payroll setup except prior payroll][SuiteResult context=Approve from CSR][SuiteResult context=Enter prior payroll setup][SuiteResult context=Modify Grid And Verify Payroll Run Grid][SuiteResult context=Add New Hire ,Verify NACHA File And Verify Supplement Flat Rate And Taxable Wage And Run Second Paycheck][SuiteResult context=Modify Employee State And Federal Tax Exemption And Run Third Paycheck]
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76

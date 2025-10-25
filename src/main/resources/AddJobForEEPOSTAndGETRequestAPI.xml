@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<parameter name="Environment" value="teamadmin" />
+	<parameter name="browser" value="chrome"></parameter>
+	<parameter name="report" value="true"></parameter>
+	<listeners>
+	<listener class-name="uzio.phix.listeners.EnvReaderListener"></listener>
+	</listeners>
+	
+	<test name="Reset POST Result">
+	<classes>
+	<class name="uzio.phix.apiScripts.AddJobForEEPOSTReuquestTest" >
+	
+	<methods>
+	<include name="cleanupReport"></include>
+	</methods>
+	</class>
+	
+	
+	</classes>	
+	</test>  
+	
+	<test name="Reset GET Result">
+	<classes>
+	<class name="uzio.phix.apiScripts.AdJobForEEGETTReuquestTest" >
+	
+	<methods>
+	<include name="cleanupReport"></include>
+	</methods>
+	</class>
+	
+	
+	</classes>	
+	</test>  
+	
+	 
+	
+	<test name="Add Job Master POST Request for Sc1">
+	<classes>
+	<class name="uzio.phix.apiScripts.AddJobForEEPOSTReuquestTest" >
+	
+	<methods>
+	<include name="postjobinMasterSc1"></include>
+	</methods>
+	</class>
+	
+	
+	</classes>	
+	</test>   
+	
+	 <test name="GET Job Master GET Request for Sc1">
+	<classes>
+	<class name="uzio.phix.apiScripts.AdJobForEEGETTReuquestTest" >
+	
+	<methods>
+	<include name="getjobsSc1"></include>
+	</methods>
+	</class>
+	
+	
+	</classes>	
+	</test>
+	
+	
+	<test name="Delete For Sc2 Job From Master ">
+	<classes>
+	<class name="uzio.phix.testScripts.DeleteJobForEETest" >
+	<methods>
+	<include name="deleteJobsFromMasterSc1"></include>
+	</methods>
+	</class>
+	
+	</classes>	
+	</test>
+	
+	
+	 <test name="Add Job Master POST Request for Sc2">
+	<classes>
+	<class name="uzio.phix.apiScripts.AddJobForEEPOSTReuquestTest" >
+	
+	<methods>
+	<include name="postjobinMasterSc2"></include>
+	</methods>
+	</class>
+	
+	
+	</classes>	
+	</test>  
+	
+	 <test name="GET Job Master GET Request for Sc2">
+	<classes>
+	<class name="uzio.phix.apiScripts.AdJobForEEGETTReuquestTest" >
+	
+	<methods>
+	<include name="getjobsSc2"></include>
+	</methods>
+	</class>
+	
+	
+	</classes>	
+	</test>
+	
+	
+	 <test name="Delete For Sc3 Job From Master ">
+	<classes>
+	<class name="uzio.phix.testScripts.DeleteCompanyMasterJobTest" >
+	<methods>
+	<include name="deleteJobsFromEELevel"></include>
+	</methods>
+	</class>
+	
+	</classes>	
+	</test>
+	
+	
+	
+	
+	
+	
+	
+	<test name="Add Job Master POST Request for Sc3">
+	<classes>
+	<class name="uzio.phix.apiScripts.AddJobForEEPOSTReuquestTest" >
+	
+	<methods>
+	<include name="postjobinMasterSc3"></include>
+	</methods>
+	</class>
+	
+	
+	</classes>	
+	</test>  
+	
+	 <test name="GET Job Master GET Request for Sc3">
+	<classes>
+	<class name="uzio.phix.apiScripts.AdJobForEEGETTReuquestTest" >
+	
+	<methods>
+	<include name="getjobsSc3"></include>
+	</methods>
+	</class>
+	
+	</classes>	
+	</test>
+	
+
+
+
+	<test name="Add Job Master POST Request for Sc4">
+	<classes>
+	<class name="uzio.phix.apiScripts.AddJobForEEPOSTReuquestTest" >
+	
+	<methods>
+	<include name="postjobinMasterSc4"></include>
+	</methods>
+	</class>
+	
+	
+	</classes>	
+	</test>  
+	
+	 <test name="GET Job Master GET Request for Sc4">
+	<classes>
+	<class name="uzio.phix.apiScripts.AdJobForEEGETTReuquestTest" >
+	
+	<methods>
+	<include name="getjobsSc4"></include>
+	</methods>
+	</class>
+	</classes>	
+	</test>
+		
+	<test name="For cleanup Delete  Job from Master cleanup ">
+	<classes>
+	<class name="uzio.phix.testScripts.DeleteJobForEETest" >
+	<methods>
+	<include name="deleteJobsFromMasterSc1"></include>
+	</methods>
+	</class>
+	
+	</classes>	
+	</test>
+
+	 <test name="Add Job Master POST Request for Sc5">
+	<classes>
+	<class name="uzio.phix.apiScripts.AddJobForEEPOSTReuquestTest" >
+	
+	<methods>
+	<include name="postjobinMasterSc5"></include>
+	</methods>
+	</class>
+	
+	
+	</classes>	
+	</test>  
+	
+	 <test name="GET Job Master GET Request for Sc5">
+	<classes>
+	<class name="uzio.phix.apiScripts.AdJobForEEGETTReuquestTest" >
+	
+	<methods>
+	<include name="getjobsSc5"></include>
+	</methods>
+	</class>
+	
+	
+	</classes>	
+	</test>
+	
+	
+	<test name="Changed Hours Data ">
+	<classes>
+	<class name="uzio.phix.testScripts.DeleteJobForEETest" >
+	<methods>
+	<include name="changeHoursForJobName"></include>
+	</methods>
+	</class>
+	
+	</classes>	
+	</test>
+		
+	<test name="Resset Data ">
+	<classes>
+	<class name="uzio.phix.testScripts.DeleteJobForEETest" >
+	<methods>
+	<include name="deleteJobsFromMasterSc5"></include>
+	</methods>
+	</class>
+	
+	</classes>	
+	</test>
+	
+	
+		<test name="Copy Report Data">
+	<classes>
+	<class name="uzio.phix.apiScripts.AdJobForEEGETTReuquestTest" >
+	
+	<methods>
+	<include name="copyReportData"></include>
+	</methods>
+	</class>
+	
+	
+	</classes>	
+	</test>
+		
+	
+	
+ 	
+
+	
+</suite> <!-- Suite -->
+ 

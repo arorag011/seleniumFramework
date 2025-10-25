@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<parameter name="Environment" value="teamadmin" />
+	<parameter name="browser" value="chrome"></parameter>
+	<parameter name="report" value="true"></parameter>
+	<listeners>
+	<listener class-name="uzio.phix.listeners.EnvReaderListener"></listener>
+	</listeners>
+	
+	
+		
+	<test name="Add Job Master POST Request">
+	<classes>
+	<class name="uzio.phix.apiScripts.CompanyMasteraddJobMasterPOSTReuquestTest" />
+	
+	</classes>	
+	</test> 
+	
+	<test name="GET Job Master GET Request">
+	<classes>
+	<class name="uzio.phix.apiScripts.CompanyMastergetJobMasterGETTReuquestTest" />
+	</classes>	
+	</test>
+	
+	
+ 	<test name="Delete Jobs From Master">
+	<classes>
+	<class name="uzio.phix.testScripts.CompanyMasterDeleteJobFromMasterScn4APITest" />
+	</classes>	
+	</test> 
+	
+	 <test name="GET Job Master After Delete Some Jobs From UI">
+	<classes>
+	<class name="uzio.phix.apiScripts.CompanyMastergetJobMasterGETTReuquestScn4Test" />
+	</classes>	
+	</test>
+	
+	 <test name="Delete and Edit Jobs From Master">
+	<classes>
+	<class name="uzio.phix.testScripts.CompanyMasterDeleteJobFromMasterScn5APITest" />
+	</classes>	
+	</test>
+	
+	
+	
+	 <test name="Add Job Master to Parent and Child ER POST Request">
+	<classes>
+	<class name="uzio.phix.apiScripts.CompanyMasterPOSTReuquestAfterEditAndDeleteJobTest" />
+	
+	</classes>	
+	</test>
+	
+	
+	 <test name="GET Job Master After Delete and Edit Some and add some JObs From POST Request ">
+	<classes>
+	<class name="uzio.phix.apiScripts.CompanyMastergetJobMasterGETTReuquestScn5Test" />
+	</classes>	
+	</test>
+	
+	<test name="Clean up Script for API Company Job Master ">
+	<classes>
+	<class name="uzio.phix.testScripts.CleanupScriptForCompanyMasterJobTest" />
+	
+	</classes>	
+	</test>
+	
+	<test name="Negative Test For GET And POST">
+	<classes>
+	<class name="uzio.phix.apiScripts.CompanyMasterGETAndPOSTNegativeTest" />
+	</classes>	
+	</test>
+</suite> <!-- Suite -->
+ 

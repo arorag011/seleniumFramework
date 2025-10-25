@@ -1,0 +1,1 @@
+curl -X "GET"  "https://demo-api-external.uzio.com/api/organization/kb/getCompanyDetails"   -H "accept: */*" -H "Authorization: Basic ZjRmZjg4ZjMtNjFkZi00NjcyLWI3ZWUtYmYxYWU0YjliYTk5Og=="

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<parameter name="Environment" value="uat" />
+	<parameter name="browser" value="chrome"></parameter>
+	<listeners>
+	<listener class-name="uzio.phix.listeners.EnvReaderListener"></listener>
+	</listeners>
+ 
+	
+	
+	<test name="UAT Forgot password for BR ER And EE">
+	<classes>
+	      
+			<class name="uzio.phix.testScripts.UATForgotPasswordTest" />
+			
+	</classes>
+	</test> 
+	 
+
+	
+	
+	
+	
+	
+</suite> <!-- Suite -->
+ 

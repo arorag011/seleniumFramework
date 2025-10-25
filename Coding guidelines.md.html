@@ -1,0 +1,76 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Coding guidelines.md</title><style></style></head><body id="preview">
+<h1 class="code-line" data-line-start=0 data-line-end=1><a id="Coding_guidelines_0"></a>Coding guidelines</h1>
+<p class="has-line-data" data-line-start="2" data-line-end="3">In order to run the automation suite smoothely and to make changes to the code without any hassle, there are some coding guidelines that need to be followed.</p>
+<h1 class="code-line" data-line-start=4 data-line-end=5><a id="Page_Object_Classes_4"></a>Page Object Classes</h1>
+<p class="has-line-data" data-line-start="6" data-line-end="7">Since we are following page object model approach, so we will be creating a java class for every page that is involved while running payroll.</p>
+<ul>
+<li class="has-line-data" data-line-start="8" data-line-end="9">Name of java file to be start with capital letter always.</li>
+<li class="has-line-data" data-line-start="9" data-line-end="10">When we open that page in the browser, the URL has the page name with it. That should be the name of our page object class.</li>
+<li class="has-line-data" data-line-start="10" data-line-end="12">Example - if page name is payroll then page object class name will be <strong>PayrollPageObjects.java</strong>.</li>
+</ul>
+<h4 class="code-line" data-line-start=12 data-line-end=13><a id="Base_page_object_class_12"></a>Base page object class</h4>
+<ul>
+<li class="has-line-data" data-line-start="13" data-line-end="14">All the common functions which can be used in any page object class should be kept in this class.</li>
+<li class="has-line-data" data-line-start="14" data-line-end="16">This class should be inherited by other page object classes.</li>
+</ul>
+<h4 class="code-line" data-line-start=16 data-line-end=17><a id="Location_16"></a>Location</h4>
+<ul>
+<li class="has-line-data" data-line-start="17" data-line-end="18">All the page object classes should be in src/main/java/uzio/phix/pageObjects folder.</li>
+<li class="has-line-data" data-line-start="18" data-line-end="20">Base class should also be in same folder.</li>
+</ul>
+<h1 class="code-line" data-line-start=20 data-line-end=21><a id="Utilities_20"></a>Utilities</h1>
+<p class="has-line-data" data-line-start="21" data-line-end="22">Following utilities has been created already in folder - src/main/resources/uzio/phix/utilities</p>
+<ul>
+<li class="has-line-data" data-line-start="23" data-line-end="24"><strong>DB Utils</strong>: All DB related logic will be written in this class.</li>
+<li class="has-line-data" data-line-start="24" data-line-end="25"><strong>ExcelUtils</strong> All excel read or write logic will be written in this class</li>
+<li class="has-line-data" data-line-start="25" data-line-end="26"><strong>ReportUtils</strong> All the report related logic should be written in this class</li>
+<li class="has-line-data" data-line-start="26" data-line-end="28"><strong>Reusables</strong> All the common functions which can be used through out the project will be written in this class</li>
+</ul>
+<h1 class="code-line" data-line-start=28 data-line-end=29><a id="Parameters_28"></a>Parameters</h1>
+<ul>
+<li class="has-line-data" data-line-start="29" data-line-end="30">All suite level parameters will declared in testng.xml</li>
+<li class="has-line-data" data-line-start="30" data-line-end="32">All other common parameters will be declared in reusables.java</li>
+</ul>
+<h1 class="code-line" data-line-start=32 data-line-end=33><a id="TestNG_XML_File_32"></a>TestNG XML File</h1>
+<ul>
+<li class="has-line-data" data-line-start="33" data-line-end="34">Suite level parameters like, environment, browser type etc. should be kept in this file.</li>
+<li class="has-line-data" data-line-start="34" data-line-end="35">Test classes can be parameterized using testng.xml</li>
+<li class="has-line-data" data-line-start="35" data-line-end="37">Grouping will be done from testng.xml.</li>
+</ul>
+<h1 class="code-line" data-line-start=37 data-line-end=38><a id="Methods_and_Exception_handling_37"></a>Methods and Exception handling</h1>
+<ul>
+<li class="has-line-data" data-line-start="38" data-line-end="39">No common/ utility method should have any hardcoded value. All values should be provided as arguements</li>
+<li class="has-line-data" data-line-start="39" data-line-end="40">No method should have throws exception written, all exceptions should be handled.</li>
+<li class="has-line-data" data-line-start="40" data-line-end="41">Test methods, testng exceptions should be handled and valid message to be entered in the reports.</li>
+<li class="has-line-data" data-line-start="41" data-line-end="42">Every exception should be handled separately. for example if one methods can throw null pointer and assertion error both exception then two catch blocks should be written one for null pointer and one for assertion error.</li>
+<li class="has-line-data" data-line-start="42" data-line-end="44">childTest is a funcion written which is used to enter proper message in reports, it should always be used while handling exception and a proper message should be provided for the end report.</li>
+</ul>
+<h1 class="code-line" data-line-start=44 data-line-end=45><a id="Environment_Property_files_44"></a>Environment Property files</h1>
+<ul>
+<li class="has-line-data" data-line-start="45" data-line-end="46">All data like, URL, DB Details, User credentials, and any other environment specific data will should be added to environment specific property file.</li>
+<li class="has-line-data" data-line-start="46" data-line-end="47">As of now, environment file carries - DB Details, URL, Broker/ CSR credentials, Exchagne IDs.</li>
+<li class="has-line-data" data-line-start="47" data-line-end="49">All the property files are stored at src/main/resources/Environment folder.</li>
+</ul>
+<h1 class="code-line" data-line-start=49 data-line-end=50><a id="Data_Assets_49"></a>Data Assets</h1>
+<ul>
+<li class="has-line-data" data-line-start="50" data-line-end="51">This folder contains all the data files, (most of them are excel files). All the data that we need to prepare for payroll setup should come from here.</li>
+<li class="has-line-data" data-line-start="51" data-line-end="52">For payroll setup, There is one file and all the pages captured while setting up payroll are added in it as sheets.</li>
+<li class="has-line-data" data-line-start="52" data-line-end="54">Location - src/main/resources/Assets.</li>
+</ul>
+<h1 class="code-line" data-line-start=54 data-line-end=55><a id="Test_Scripts_54"></a>Test Scripts</h1>
+<ul>
+<li class="has-line-data" data-line-start="55" data-line-end="57">We have separated all the test cases from each other which means, each time a test case will run driver will launch a new browser instance and after test case ends it will get closed. So all the test cases should be created in a manner where they will not be dependent on other test cases.</li>
+</ul>
+<h1 class="code-line" data-line-start=57 data-line-end=58><a id="Miscellaneous_57"></a>Miscellaneous</h1>
+<ul>
+<li class="has-line-data" data-line-start="58" data-line-end="59">Locators should be used wisely, only relative xpaths should be used.</li>
+<li class="has-line-data" data-line-start="59" data-line-end="65">Every common method, function, variable should be commented with javadoc annotations. This will create java doc for every method and user can see description of any method just by hovering mouse over it.<br>
+/**<br>
+* Description of the method or class or variable.<br>
+*<br>
+*/</li>
+</ul>
+<hr>
+<hr>
+<p class="has-line-data" data-line-start="67" data-line-end="68"><strong>Revision 1.0, Author - Gaurav Arora</strong></p>
+</body></html>

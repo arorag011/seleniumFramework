@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<parameter name="Environment" value="phix1301" />
+	<parameter name="browser" value="chrome"></parameter>
+	<listeners>
+	<listener class-name="uzio.phix.listeners.EnvReaderListener"></listener>
+	</listeners>
+	
+	<test name="Creating New  employer For CA And NV State ">
+	<classes>
+	<class name="uzio.phix.testScripts.BenefitNewERCreationSingleFEINLTest" />
+	</classes>	
+	</test>
+	
+	<test name="Adding 5 EE for CA and 5 For NV state">
+	<classes>
+	<class name="uzio.phix.testScripts.AddEmployeeForSingleFEINForBenfitTest" />
+	</classes>	
+	</test>
+	
+	
+ 	<test name="Test Case for Validating User First Four Test case for Single FEIN">
+	<classes>
+	 <class name="uzio.phix.testScripts.BenefitSingleFEINNewEELoginPart1Test" />
+	
+	</classes>
+	</test>
+	
+	<test name="Test Case for Validating User First Four Test case with Different Access for Single FEIN">
+	<classes>
+	 <class name="uzio.phix.testScripts.BenefitSingleFEINNewEELoginPart2Test" />
+	
+	 
+	</classes>
+	</test>
+	
+</suite> <!-- Suite -->
+ 

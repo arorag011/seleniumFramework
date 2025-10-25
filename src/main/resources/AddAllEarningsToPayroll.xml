@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<parameter name="Environment" value="teamadmin" />
+	<parameter name="browser" value="chrome"></parameter>
+	<parameter name="report" value="true"></parameter>
+	<listeners>
+	<listener class-name="uzio.phix.listeners.EnvReaderListener"></listener>
+	</listeners>
+
+	 <test name="Get All Payroll Start And End Date">
+	<classes>
+	<class name="uzio.phix.testScripts.GetAllPayrollStartDateAndEndDateTest" >
+	<methods>
+	
+	<include name ="getallPayollStartEndDate" />
+	</methods>
+	</class>
+	</classes>	
+	</test> 
+	
+	<test name="Add All Earnings To Payroll POST Request For Weekly,Biweeky Monthly and semi monthly">
+	<classes>
+	<class name="uzio.phix.apiScripts.AddEarningsToPayrollTest" />
+	
+	</classes>	
+	</test> 
+	
+	 <test name="Validate All POST Request Data">
+	<classes>
+	<class name="uzio.phix.testScripts.ValidateGETAllEarningPOSTRequestDataTest" />
+	</classes>	
+	</test> 
+	
+	
+	<test name="Add All Earnings To Payroll POST Request FOr Neative Scenario">
+	<classes>
+	<class name="uzio.phix.apiScripts.NegativeTestCasesaddEarningsToPayrollTest" />
+	
+	</classes>	
+	</test> 
+	
+	<test name=" ReSetting EE Earnings">
+	<classes>
+	<class name="uzio.phix.testScripts.ChangeEarningZeroTONonZeroForEETest" />
+	</classes>	
+	</test>
+	
+	<test name="Get All Payroll Start And End Date For Nozero earning at EE Level">
+	<classes>
+	<class name="uzio.phix.testScripts.GetAllPayrollStartDateAndEndDateTest" >
+	<methods>
+	
+	<include name ="getallPayollStartEndDateSC2" />
+	</methods>
+	</class>
+	</classes>	
+	</test> 
+	<test name="Add All Earnings To Payroll to nonzero POST Request">
+	<classes>
+	<class name="uzio.phix.apiScripts.AddEarningsToPayrollTest" />
+	
+	</classes>	
+	</test> 
+	
+	<test name="Validate Again after changing in earning zero to nonzero All POST Request Data">
+	<classes>
+	<class name="uzio.phix.testScripts.ValidateGETAllEarningPOSTRequestDataWithNonZeroTest" />
+	</classes>	
+	</test> 
+	
+		<test name="Get All Payroll Start And End Date For Negative earning at EE Level">
+	<classes>
+	<class name="uzio.phix.testScripts.GetAllPayrollStartDateAndEndDateTest" >
+	<methods>
+	
+	<include name ="getallPayollStartEndDateSC3" />
+	</methods>
+	</class>
+	</classes>	
+	</test> 
+	<test name="Add All Earnings To Payroll to Negative Earnings POST Request">
+	<classes>
+	<class name="uzio.phix.apiScripts.NegativeEarningsToPayrollTest" />
+	
+	</classes>	
+	</test>
+	<test name="Validate Negative Earning POST Request Data">
+	<classes>
+	<class name="uzio.phix.testScripts.ValidateNegativeEarningPostRequestDataTest" />
+	</classes>	
+	</test>
+	
+	
+	
+	
+	<test name="Get All Payroll Start And End Date For Positive earning at EE Level">
+	<classes>
+	<class name="uzio.phix.testScripts.GetAllPayrollStartDateAndEndDateTest" >
+	<methods>
+	
+	<include name ="getallPayollStartEndDateSC3" />
+	</methods>
+	</class>
+	</classes>	
+	</test> 
+	<test name="Add All Earnings To Payroll to Postive Earnings POST Request for Data reset">
+	<classes>
+	<class name="uzio.phix.apiScripts.PositiveEarningsToPayrollTest" />
+	
+	</classes>	
+	</test>
+	
+	
+	<test name=" ReSetting EE Earnings From NonZero to Zero">
+	<classes>
+	<class name="uzio.phix.testScripts.ChangeEarningNonZeroTOZeroForEETest" />
+	</classes>	
+	</test>
+	
+	
+	
+	
+	
+	
+</suite> <!-- Suite -->
+ 

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<parameter name="Environment" value="uat" />
+	<parameter name="browser" value="chrome"></parameter>
+	<listeners>
+	<listener class-name="uzio.phix.listeners.EnvReaderListener"></listener>
+	</listeners>
+	
+ <test name="Creating New employer and Uzio Payroll And EE Handbook Access For MN State">
+	<classes>
+	<class name="uzio.phix.testScripts.MNNewERCreationForEmployeeHandbookTest" />
+	</classes>	
+	</test>
+	<test name="Adding MN state EE By census Upload">
+	<classes>
+	 <class name="uzio.phix.testScripts.EECensusUploadForEmployeeHandbookTest" />
+	</classes>
+	
+	</test> 
+	
+	<test name="Employee handbook Onbaording document Verification">
+	<classes>
+	 <class name="uzio.phix.testScripts.EmployeeHandbookTest" />
+		
+	 
+	
+	</classes>
+	
+	
+	</test> 
+
+	<test name="All Employee Handbook And Hireonboarding Test case verification">
+	<classes>
+	 <class name="uzio.phix.testScripts.HireOnBoardingTemplateValidationTest" >
+		 <!--<methods>
+			 <include name="verifySignedDocumentByERLogin"></include>
+			 
+		 </methods>-->
+	 </class>
+	</classes>
+	
+	
+	</test>  
+	 
+	
+</suite> <!-- Suite -->
+ 

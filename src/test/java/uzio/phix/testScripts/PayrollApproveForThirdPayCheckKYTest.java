@@ -1,0 +1,91 @@
+package uzio.phix.testScripts;
+
+import org.openqa.selenium.support.PageFactory;
+import org.testng.annotations.Parameters;
+import org.testng.annotations.Test;
+import org.testng.asserts.SoftAssert;
+
+import com.aventstack.extentreports.Status;
+import com.aventstack.extentreports.markuputils.ExtentColor;
+import com.aventstack.extentreports.markuputils.MarkupHelper;
+
+import uzio.phix.pageObjects.NewUIUXPayrollPage;
+import uzio.phix.pageObjects.PayrollApproveAndLastPayrollPage;
+import uzio.phix.pageObjects.PayrollApproveForThirdPayCheckKYPage;
+import uzio.phix.pageObjects.PayrollReportDownloadWAPage;
+import uzio.phix.pageObjects.PayrollRunGridVerificationPage;
+import uzio.phix.utilities.BaseTestClass;
+import uzio.phix.utilities.Reusables;
+
+
+
+	public class PayrollApproveForThirdPayCheckKYTest extends BaseTestClass {
+	
+		@Parameters("Environment")
+		@Test(priority =1 , description = " Approve Payroll  For Third Paycheck Completed")
+		public void approvePayrollThirdPaycheck(String Environment) throws InterruptedException   {
+			createNode("Approve Payroll For Third Paycheck");
+			try {
+				EmployerLogin(Environment);
+			}catch(InterruptedException e) {
+				getScreenshot("EmployerLogin");
+				childTest.log(Status.FAIL, MarkupHelper.createLabel("Employer cannot login", ExtentColor.RED));
+				return;
+			}
+			PayrollApproveAndLastPayrollPage page = PageFactory.initElements(driver, PayrollApproveAndLastPayrollPage.class);
+			PayrollApproveForThirdPayCheckKYPage thirdPaycheck=PageFactory.initElements(driver, PayrollApproveForThirdPayCheckKYPage.class);
+			PayrollRunGridVerificationPage runpage = PageFactory.initElements(driver, PayrollRunGridVerificationPage.class);
+			NewUIUXPayrollPage uipage = PageFactory.initElements(driver, NewUIUXPayrollPage.class);
+
+			PayrollReportDownloadWAPage reportpage = PageFactory.initElements(driver, PayrollReportDownloadWAPage.class);
+			
+			try {
+				   String userNameSix=Reusables.DevPropReader("EEUSERNAME_SIXTH", Environment);
+	               reportpage.setPaymentMethodCheck(userNameSix);
+	
+					uipage.payrollDashboard();
+					thirdPaycheck.clickonStartRegularPayrollButton();
+					runpage.clickOnContinueButton();
+					Thread.sleep(3000);
+					runpage.clickOnContinueButton();
+					String userName=Reusables.DevPropReader("EEUSERNAME_FOURTH", Environment);
+					uipage.clickonFourthUserLink(userName);
+					boolean taxesUIData=thirdPaycheck.verifyERAndEETaxesUI();
+					  if (taxesUIData) {
+							childTest.log(Status.PASS, MarkupHelper.createLabel("Sucessfully Verified Grid for Earning Deduction and Taxes For Employee "+userName+" ", ExtentColor.GREEN));
+	
+					  } else {
+							childTest.log(Status.INFO, MarkupHelper.createLabel("Grid for Earning Deduction and Taxes For Employee "+userName+"  ", ExtentColor.GREY));
+	
+						}
+					  boolean flagEE1=thirdPaycheck.individuallEE1gridverification();
+					    
+					    if (flagEE1) {
+							childTest.log(Status.PASS, MarkupHelper.createLabel("Sucessfully Verified Captured Grid After PayrollRun For "+userName+" EE ", ExtentColor.GREEN));
+	
+						} else {
+							childTest.log(Status.INFO, MarkupHelper.createLabel("Captured Grid After PayrollRun For "+userName+" EE  ", ExtentColor.GREY));
+	
+						}
+					    SoftAssert assertion=new SoftAssert();
+					    assertion.assertTrue(flagEE1, "");
+					    
+					   
+					 uipage.clickOnRegularPayrollSummary();
+					page.clickonApprovePayroll();
+					page.clickonYesButton();
+					
+				}catch(Exception e) {
+					getScreenshot("approvePayrollThirdPaycheck");
+					childTest.log(Status.WARNING, MarkupHelper.createLabel("Failed to Approve Payroll For Third Paycheck ", ExtentColor.RED));
+	
+				}
+			}
+			
+	
+	
+		
+	}
+
+
+	

@@ -1,0 +1,1137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<<<<<<< HEAD
+<testng-results ignored="2" total="4" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2020-10-20T14:04:21 IST" name="Suite" finished-at="2020-10-20T14:07:31 IST" duration-ms="190071">
+    <groups>
+    </groups>
+    <test started-at="2020-10-20T14:04:21 IST" name="Enter prior payroll setup" finished-at="2020-10-20T14:07:31 IST" duration-ms="190071">
+      <class name="uzio.phix.testScripts.PayrollRunIndividualEEGridWATest">
+        <test-method is-config="true" signature="getclass()[pri:0, instance:uzio.phix.testScripts.PayrollRunIndividualEEGridWATest@7a419da4]" started-at="2020-10-20T14:06:29 IST" name="getclass" finished-at="2020-10-20T14:06:29 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method is-config="true" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.PayrollRunIndividualEEGridWATest@7a419da4]" started-at="2020-10-20T14:06:29 IST" name="Launch_Browser" finished-at="2020-10-20T14:06:38 IST" duration-ms="9364" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=PayrollRunIndividualEEGridWATest.verifyEEPayrollGrid(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollRunIndividualEEGridWATest@7a419da4] output={null}]]]>
+=======
+<testng-results skipped="0" failed="0" ignored="31" total="55" passed="24">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Suite" duration-ms="4916637" started-at="2020-10-19T13:06:43 IST" finished-at="2020-10-19T14:28:39 IST">
+    <groups>
+    </groups>
+    <test name="Creating New employer and Uzio Payroll Access For CO State" duration-ms="268149" started-at="2020-10-19T13:06:43 IST" finished-at="2020-10-19T13:11:11 IST">
+      <class name="uzio.phix.testScripts.CONewERCreationTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.CONewERCreationTest@10bbd20a]" name="getclass" is-config="true" duration-ms="3" started-at="2020-10-19T13:06:43 IST" finished-at="2020-10-19T13:06:43 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.CONewERCreationTest@10bbd20a]" name="Launch_Browser" is-config="true" duration-ms="11090" started-at="2020-10-19T13:06:43 IST" finished-at="2020-10-19T13:06:54 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=CONewERCreationTest.newEmployerCreation(java.lang.String)[pri:1, instance:uzio.phix.testScripts.CONewERCreationTest@10bbd20a] output={null}]]]>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+<<<<<<< HEAD
+        <test-method signature="verifyEEPayrollGrid(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollRunIndividualEEGridWATest@7a419da4]" started-at="2020-10-20T14:06:38 IST" name="verifyEEPayrollGrid" description="Execution For Verify individual EE Payroll Grid Completed" finished-at="2020-10-20T14:07:30 IST" duration-ms="51933" status="PASS">
+=======
+        <test-method status="PASS" signature="newEmployerCreation(java.lang.String)[pri:1, instance:uzio.phix.testScripts.CONewERCreationTest@10bbd20a]" name="newEmployerCreation" duration-ms="255629" started-at="2020-10-19T13:06:54 IST" description="Execution For Creating New Employer For CO Completed" finished-at="2020-10-19T13:11:10 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- newEmployerCreation -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.CONewERCreationTest@10bbd20a]" name="getResult" is-config="true" duration-ms="1366" started-at="2020-10-19T13:11:10 IST" finished-at="2020-10-19T13:11:11 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=newEmployerCreation status=SUCCESS method=CONewERCreationTest.newEmployerCreation(java.lang.String)[pri:1, instance:uzio.phix.testScripts.CONewERCreationTest@10bbd20a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.CONewERCreationTest -->
+    </test> <!-- Creating New employer and Uzio Payroll Access For CO State -->
+    <test name="Adding CO state EE By census Upload" duration-ms="61849" started-at="2020-10-19T13:11:11 IST" finished-at="2020-10-19T13:12:13 IST">
+      <class name="uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest@305fd85d]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T13:11:11 IST" finished-at="2020-10-19T13:11:11 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest@305fd85d]" name="Launch_Browser" is-config="true" duration-ms="9214" started-at="2020-10-19T13:11:11 IST" finished-at="2020-10-19T13:11:20 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=AddEmployeeByCensusUploadForCOTest.addEmployeeByCensusUpload(java.lang.String)[pri:1, instance:uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest@305fd85d] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="addEmployeeByCensusUpload(java.lang.String)[pri:1, instance:uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest@305fd85d]" name="addEmployeeByCensusUpload" duration-ms="51031" started-at="2020-10-19T13:11:20 IST" description="Execution For Adding Employee For CO State By Census Upload, Completed" finished-at="2020-10-19T13:12:11 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEmployeeByCensusUpload -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest@305fd85d]" name="getResult" is-config="true" duration-ms="1595" started-at="2020-10-19T13:12:11 IST" finished-at="2020-10-19T13:12:13 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addEmployeeByCensusUpload status=SUCCESS method=AddEmployeeByCensusUploadForCOTest.addEmployeeByCensusUpload(java.lang.String)[pri:1, instance:uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest@305fd85d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest -->
+    </test> <!-- Adding CO state EE By census Upload -->
+    <test name="Enter payroll setup except prior payroll" duration-ms="1306363" started-at="2020-10-19T13:12:13 IST" finished-at="2020-10-19T13:34:00 IST">
+      <class name="uzio.phix.testScripts.EmployerPayrollSetupForCO">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T13:12:13 IST" finished-at="2020-10-19T13:12:13 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="Launch_Browser" is-config="true" duration-ms="9514" started-at="2020-10-19T13:12:13 IST" finished-at="2020-10-19T13:12:23 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=EmployerPayrollSetupForCO.PayrollCompanyLevelSetup(java.lang.String)[pri:1, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="PayrollCompanyLevelSetup(java.lang.String)[pri:1, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="PayrollCompanyLevelSetup" duration-ms="470281" started-at="2020-10-19T13:12:23 IST" description="Setting up company level earnings, deductions and contributions." finished-at="2020-10-19T13:20:13 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PayrollCompanyLevelSetup -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="getResult" is-config="true" duration-ms="1453" started-at="2020-10-19T13:20:13 IST" finished-at="2020-10-19T13:20:14 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=PayrollCompanyLevelSetup status=SUCCESS method=EmployerPayrollSetupForCO.PayrollCompanyLevelSetup(java.lang.String)[pri:1, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="Launch_Browser" is-config="true" duration-ms="10891" started-at="2020-10-19T13:20:14 IST" finished-at="2020-10-19T13:20:25 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=EmployerPayrollSetupForCO.setupEmployeePayroll(java.lang.String)[pri:2, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="setupEmployeePayroll(java.lang.String)[pri:2, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="setupEmployeePayroll" duration-ms="540103" started-at="2020-10-19T13:20:25 IST" description="Setting up employee payroll setup for each employee and assigning earrnings to every employee based on data provided through excel sheets" finished-at="2020-10-19T13:29:25 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupEmployeePayroll -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="getResult" is-config="true" duration-ms="1259" started-at="2020-10-19T13:29:25 IST" finished-at="2020-10-19T13:29:27 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=setupEmployeePayroll status=SUCCESS method=EmployerPayrollSetupForCO.setupEmployeePayroll(java.lang.String)[pri:2, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="Launch_Browser" is-config="true" duration-ms="9247" started-at="2020-10-19T13:29:27 IST" finished-at="2020-10-19T13:29:36 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=EmployerPayrollSetupForCO.addPayrollCalender(java.lang.String)[pri:3, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="addPayrollCalender(java.lang.String)[pri:3, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="addPayrollCalender" duration-ms="106386" started-at="2020-10-19T13:29:36 IST" description="Payroll Calendar Setup" finished-at="2020-10-19T13:31:22 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addPayrollCalender -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="getResult" is-config="true" duration-ms="1613" started-at="2020-10-19T13:31:22 IST" finished-at="2020-10-19T13:31:24 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addPayrollCalender status=SUCCESS method=EmployerPayrollSetupForCO.addPayrollCalender(java.lang.String)[pri:3, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="Launch_Browser" is-config="true" duration-ms="9486" started-at="2020-10-19T13:31:24 IST" finished-at="2020-10-19T13:31:33 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=EmployerPayrollSetupForCO.addInfomationForPayrollSetup(java.lang.String)[pri:4, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="addInfomationForPayrollSetup(java.lang.String)[pri:4, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="addInfomationForPayrollSetup" duration-ms="78774" started-at="2020-10-19T13:31:33 IST" description="Entering company, fed tax, state tax, and company account information" finished-at="2020-10-19T13:32:52 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addInfomationForPayrollSetup -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="getResult" is-config="true" duration-ms="1594" started-at="2020-10-19T13:32:52 IST" finished-at="2020-10-19T13:32:54 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addInfomationForPayrollSetup status=SUCCESS method=EmployerPayrollSetupForCO.addInfomationForPayrollSetup(java.lang.String)[pri:4, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="Launch_Browser" is-config="true" duration-ms="9662" started-at="2020-10-19T13:32:54 IST" finished-at="2020-10-19T13:33:03 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=EmployerPayrollSetupForCO.addCompanyBankDetails(java.lang.String)[pri:5, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="addCompanyBankDetails(java.lang.String)[pri:5, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="addCompanyBankDetails" duration-ms="54724" started-at="2020-10-19T13:33:03 IST" description="Adding company account info" finished-at="2020-10-19T13:33:58 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addCompanyBankDetails -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb]" name="getResult" is-config="true" duration-ms="1354" started-at="2020-10-19T13:33:58 IST" finished-at="2020-10-19T13:34:00 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addCompanyBankDetails status=SUCCESS method=EmployerPayrollSetupForCO.addCompanyBankDetails(java.lang.String)[pri:5, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.EmployerPayrollSetupForCO -->
+    </test> <!-- Enter payroll setup except prior payroll -->
+    <test name="Approve from CSR" duration-ms="117474" started-at="2020-10-19T13:34:00 IST" finished-at="2020-10-19T13:35:57 IST">
+      <class name="uzio.phix.testScripts.CSRFlow">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.CSRFlow@bd8db5a]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T13:34:00 IST" finished-at="2020-10-19T13:34:00 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.CSRFlow@bd8db5a]" name="Launch_Browser" is-config="true" duration-ms="9862" started-at="2020-10-19T13:34:00 IST" finished-at="2020-10-19T13:34:10 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=CSRFlow.csrApprovingBankAccount(java.lang.String)[pri:2, instance:uzio.phix.testScripts.CSRFlow@bd8db5a] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="csrApprovingBankAccount(java.lang.String)[pri:2, instance:uzio.phix.testScripts.CSRFlow@bd8db5a]" name="csrApprovingBankAccount" duration-ms="106309" started-at="2020-10-19T13:34:10 IST" description="Editing company bank account" finished-at="2020-10-19T13:35:56 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- csrApprovingBankAccount -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.CSRFlow@bd8db5a]" name="getResult" is-config="true" duration-ms="1294" started-at="2020-10-19T13:35:56 IST" finished-at="2020-10-19T13:35:57 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=csrApprovingBankAccount status=SUCCESS method=CSRFlow.csrApprovingBankAccount(java.lang.String)[pri:2, instance:uzio.phix.testScripts.CSRFlow@bd8db5a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.CSRFlow -->
+    </test> <!-- Approve from CSR -->
+    <test name="Enter prior payroll setup" duration-ms="82670" started-at="2020-10-19T13:35:57 IST" finished-at="2020-10-19T13:37:20 IST">
+      <class name="uzio.phix.testScripts.EmployerPayrollSetupForCO">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@2a556333]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T13:35:57 IST" finished-at="2020-10-19T13:35:57 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@2a556333]" name="Launch_Browser" is-config="true" duration-ms="9556" started-at="2020-10-19T13:35:57 IST" finished-at="2020-10-19T13:36:07 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=EmployerPayrollSetupForCO.priorPayrollSetup(java.lang.String)[pri:6, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@2a556333] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="priorPayrollSetup(java.lang.String)[pri:6, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@2a556333]" name="priorPayrollSetup" duration-ms="71438" started-at="2020-10-19T13:36:07 IST" description="Entering prior payroll data" finished-at="2020-10-19T13:37:18 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- priorPayrollSetup -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@2a556333]" name="getResult" is-config="true" duration-ms="1668" started-at="2020-10-19T13:37:18 IST" finished-at="2020-10-19T13:37:20 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=priorPayrollSetup status=SUCCESS method=EmployerPayrollSetupForCO.priorPayrollSetup(java.lang.String)[pri:6, instance:uzio.phix.testScripts.EmployerPayrollSetupForCO@2a556333] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.EmployerPayrollSetupForCO -->
+    </test> <!-- Enter prior payroll setup -->
+    <test name="Modify Grid And Verify Payroll Run Grid" duration-ms="831881" started-at="2020-10-19T13:37:20 IST" finished-at="2020-10-19T13:51:12 IST">
+      <class name="uzio.phix.testScripts.PayrollRunGridVerificationCOTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.PayrollRunGridVerificationCOTest@3d921e20]" name="getclass" is-config="true" duration-ms="1" started-at="2020-10-19T13:45:59 IST" finished-at="2020-10-19T13:45:59 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.PayrollRunGridVerificationCOTest@3d921e20]" name="Launch_Browser" is-config="true" duration-ms="9831" started-at="2020-10-19T13:45:59 IST" finished-at="2020-10-19T13:46:09 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=PayrollRunGridVerificationCOTest.verifyPayrollGrid(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollRunGridVerificationCOTest@3d921e20] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="verifyPayrollGrid(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollRunGridVerificationCOTest@3d921e20]" name="verifyPayrollGrid" duration-ms="97840" started-at="2020-10-19T13:46:09 IST" description="Execution For Verify Payroll Grid Completed" finished-at="2020-10-19T13:47:47 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPayrollGrid -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.PayrollRunGridVerificationCOTest@3d921e20]" name="getResult" is-config="true" duration-ms="1188" started-at="2020-10-19T13:47:47 IST" finished-at="2020-10-19T13:47:48 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyPayrollGrid status=SUCCESS method=PayrollRunGridVerificationCOTest.verifyPayrollGrid(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollRunGridVerificationCOTest@3d921e20] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.PayrollRunGridVerificationCOTest -->
+      <class name="uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest@36b4cef0]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T13:47:48 IST" finished-at="2020-10-19T13:47:48 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest@36b4cef0]" name="Launch_Browser" is-config="true" duration-ms="10088" started-at="2020-10-19T13:47:48 IST" finished-at="2020-10-19T13:47:58 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=PayrollRunIndividualEEGridCOTest.verifyEEPayrollGrid(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest@36b4cef0] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="verifyEEPayrollGrid(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest@36b4cef0]" name="verifyEEPayrollGrid" duration-ms="54905" started-at="2020-10-19T13:47:58 IST" description="Execution For Verify individual EE Payroll Grid Completed" finished-at="2020-10-19T13:48:53 IST">
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEEPayrollGrid -->
+<<<<<<< HEAD
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.PayrollRunIndividualEEGridWATest@7a419da4]" started-at="2020-10-20T14:07:30 IST" name="getResult" finished-at="2020-10-20T14:07:31 IST" duration-ms="1208" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyEEPayrollGrid status=SUCCESS method=PayrollRunIndividualEEGridWATest.verifyEEPayrollGrid(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollRunIndividualEEGridWATest@7a419da4] output={null}]]]>
+=======
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest@36b4cef0]" name="getResult" is-config="true" duration-ms="1537" started-at="2020-10-19T13:48:53 IST" finished-at="2020-10-19T13:48:55 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyEEPayrollGrid status=SUCCESS method=PayrollRunIndividualEEGridCOTest.verifyEEPayrollGrid(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest@36b4cef0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest -->
+      <class name="uzio.phix.testScripts.PayrollEEContributionAndDeductionTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.PayrollEEContributionAndDeductionTest@42f93a98]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T13:39:41 IST" finished-at="2020-10-19T13:39:41 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.PayrollEEContributionAndDeductionTest@42f93a98]" name="Launch_Browser" is-config="true" duration-ms="9619" started-at="2020-10-19T13:39:41 IST" finished-at="2020-10-19T13:39:50 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=PayrollEEContributionAndDeductionTest.deuctionAndContributionAtEE(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollEEContributionAndDeductionTest@42f93a98] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="deuctionAndContributionAtEE(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollEEContributionAndDeductionTest@42f93a98]" name="deuctionAndContributionAtEE" duration-ms="145873" started-at="2020-10-19T13:39:50 IST" description="Execution For Add Deuction And Contribution At EE Level Completed" finished-at="2020-10-19T13:42:16 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deuctionAndContributionAtEE -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.PayrollEEContributionAndDeductionTest@42f93a98]" name="getResult" is-config="true" duration-ms="1225" started-at="2020-10-19T13:42:16 IST" finished-at="2020-10-19T13:42:17 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=deuctionAndContributionAtEE status=SUCCESS method=PayrollEEContributionAndDeductionTest.deuctionAndContributionAtEE(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollEEContributionAndDeductionTest@42f93a98] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.PayrollEEContributionAndDeductionTest -->
+      <class name="uzio.phix.testScripts.TerminateEETest">
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.TerminateEETest@1a1d6a08]" name="Launch_Browser" is-config="true" duration-ms="10593" started-at="2020-10-19T13:50:03 IST" finished-at="2020-10-19T13:50:13 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=TerminateEETest.terminateEmployee(java.lang.String)[pri:1, instance:uzio.phix.testScripts.TerminateEETest@1a1d6a08] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.TerminateEETest@1a1d6a08]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T13:50:03 IST" finished-at="2020-10-19T13:50:03 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="terminateEmployee(java.lang.String)[pri:1, instance:uzio.phix.testScripts.TerminateEETest@1a1d6a08]" name="terminateEmployee" duration-ms="57040" started-at="2020-10-19T13:50:13 IST" description="Execution For Terminating Single Employee Completed" finished-at="2020-10-19T13:51:10 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- terminateEmployee -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.TerminateEETest@1a1d6a08]" name="getResult" is-config="true" duration-ms="1553" started-at="2020-10-19T13:51:10 IST" finished-at="2020-10-19T13:51:12 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=terminateEmployee status=SUCCESS method=TerminateEETest.terminateEmployee(java.lang.String)[pri:1, instance:uzio.phix.testScripts.TerminateEETest@1a1d6a08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.TerminateEETest -->
+      <class name="uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest@631330c]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T13:37:20 IST" finished-at="2020-10-19T13:37:20 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest@631330c]" name="Launch_Browser" is-config="true" duration-ms="9929" started-at="2020-10-19T13:37:20 IST" finished-at="2020-10-19T13:37:30 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=PayrollEERegularPayTypeChangeTest.modifyHourlyPayType(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest@631330c] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="modifyHourlyPayType(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest@631330c]" name="modifyHourlyPayType" duration-ms="128868" started-at="2020-10-19T13:37:30 IST" description="Execution For Modify employee paytype and pay rate Completed" finished-at="2020-10-19T13:39:39 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- modifyHourlyPayType -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest@631330c]" name="getResult" is-config="true" duration-ms="1733" started-at="2020-10-19T13:39:39 IST" finished-at="2020-10-19T13:39:41 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=modifyHourlyPayType status=SUCCESS method=PayrollEERegularPayTypeChangeTest.modifyHourlyPayType(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest@631330c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest -->
+      <class name="uzio.phix.testScripts.PayrollCLLevelEarningTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.PayrollCLLevelEarningTest@3234e239]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T13:43:29 IST" finished-at="2020-10-19T13:43:29 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.PayrollCLLevelEarningTest@3234e239]" name="Launch_Browser" is-config="true" duration-ms="10245" started-at="2020-10-19T13:43:29 IST" finished-at="2020-10-19T13:43:40 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=PayrollCLLevelEarningTest.addearningatCLLevel(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollCLLevelEarningTest@3234e239] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="addearningatCLLevel(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollCLLevelEarningTest@3234e239]" name="addearningatCLLevel" duration-ms="138112" started-at="2020-10-19T13:43:40 IST" description="Execution For Adding earning at CL Level Completed" finished-at="2020-10-19T13:45:58 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addearningatCLLevel -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.PayrollCLLevelEarningTest@3234e239]" name="getResult" is-config="true" duration-ms="1654" started-at="2020-10-19T13:45:58 IST" finished-at="2020-10-19T13:45:59 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addearningatCLLevel status=SUCCESS method=PayrollCLLevelEarningTest.addearningatCLLevel(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollCLLevelEarningTest@3234e239] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.PayrollCLLevelEarningTest -->
+      <class name="uzio.phix.testScripts.PayrollEEChangeFITTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.PayrollEEChangeFITTest@c46bcd4]" name="getclass" is-config="true" duration-ms="1" started-at="2020-10-19T13:42:17 IST" finished-at="2020-10-19T13:42:17 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.PayrollEEChangeFITTest@c46bcd4]" name="Launch_Browser" is-config="true" duration-ms="10043" started-at="2020-10-19T13:42:17 IST" finished-at="2020-10-19T13:42:27 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=PayrollEEChangeFITTest.changeFITatEELevel(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollEEChangeFITTest@c46bcd4] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="changeFITatEELevel(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollEEChangeFITTest@c46bcd4]" name="changeFITatEELevel" duration-ms="60473" started-at="2020-10-19T13:42:27 IST" description="Execution For Changing FIT Other Tax Exemption Completed" finished-at="2020-10-19T13:43:28 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- changeFITatEELevel -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.PayrollEEChangeFITTest@c46bcd4]" name="getResult" is-config="true" duration-ms="1516" started-at="2020-10-19T13:43:28 IST" finished-at="2020-10-19T13:43:29 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=changeFITatEELevel status=SUCCESS method=PayrollEEChangeFITTest.changeFITatEELevel(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollEEChangeFITTest@c46bcd4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.PayrollEEChangeFITTest -->
+      <class name="uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest@fad74ee]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T13:48:55 IST" finished-at="2020-10-19T13:48:55 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest@fad74ee]" name="Launch_Browser" is-config="true" duration-ms="12075" started-at="2020-10-19T13:48:55 IST" finished-at="2020-10-19T13:49:07 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=PayrollApproveAndLastPayrollCOTest.approvePayroll(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest@fad74ee] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="approvePayroll(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest@fad74ee]" name="approvePayroll" duration-ms="54563" started-at="2020-10-19T13:49:07 IST" description=" Approve Payroll  And verify Last Payroll Run" finished-at="2020-10-19T13:50:01 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- approvePayroll -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest@fad74ee]" name="getResult" is-config="true" duration-ms="1346" started-at="2020-10-19T13:50:01 IST" finished-at="2020-10-19T13:50:03 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=approvePayroll status=SUCCESS method=PayrollApproveAndLastPayrollCOTest.approvePayroll(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest@fad74ee] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest -->
+    </test> <!-- Modify Grid And Verify Payroll Run Grid -->
+    <test name="Add New Hire ,Verify NACHA File And Verify Supplement Flat Rate And Taxable Wage And Run Second Paycheck" duration-ms="2077357" started-at="2020-10-19T13:51:12 IST" finished-at="2020-10-19T14:25:49 IST">
+      <class name="uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest">
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest@23d2a7e8]" name="Launch_Browser" is-config="true" duration-ms="9497" started-at="2020-10-19T14:24:19 IST" finished-at="2020-10-19T14:24:29 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=PayrollApproveForSecondPayCheckTest.approvePayrollSecondPaycheck(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest@23d2a7e8] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest@23d2a7e8]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T14:24:19 IST" finished-at="2020-10-19T14:24:19 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="approvePayrollSecondPaycheck(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest@23d2a7e8]" name="approvePayrollSecondPaycheck" duration-ms="79498" started-at="2020-10-19T14:24:29 IST" description=" Approve Payroll  For Second Paycheck Completed" finished-at="2020-10-19T14:25:48 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- approvePayrollSecondPaycheck -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest@23d2a7e8]" name="getResult" is-config="true" duration-ms="1210" started-at="2020-10-19T14:25:48 IST" finished-at="2020-10-19T14:25:49 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=approvePayrollSecondPaycheck status=SUCCESS method=PayrollApproveForSecondPayCheckTest.approvePayrollSecondPaycheck(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest@23d2a7e8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest -->
+      <class name="uzio.phix.testScripts.NewHirePayrollSaveTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.NewHirePayrollSaveTest@6b9651f3]" name="getclass" is-config="true" duration-ms="1" started-at="2020-10-19T13:52:21 IST" finished-at="2020-10-19T13:52:21 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.NewHirePayrollSaveTest@6b9651f3]" name="Launch_Browser" is-config="true" duration-ms="10503" started-at="2020-10-19T13:52:21 IST" finished-at="2020-10-19T13:52:31 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=NewHirePayrollSaveTest.newHirePayrollDataSaving(java.lang.String)[pri:1, instance:uzio.phix.testScripts.NewHirePayrollSaveTest@6b9651f3] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="newHirePayrollDataSaving(java.lang.String)[pri:1, instance:uzio.phix.testScripts.NewHirePayrollSaveTest@6b9651f3]" name="newHirePayrollDataSaving" duration-ms="84746" started-at="2020-10-19T13:52:31 IST" description="Execution For New Hire Payroll Saving Completed" finished-at="2020-10-19T13:53:56 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- newHirePayrollDataSaving -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.NewHirePayrollSaveTest@6b9651f3]" name="getResult" is-config="true" duration-ms="1392" started-at="2020-10-19T13:53:56 IST" finished-at="2020-10-19T13:53:58 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=newHirePayrollDataSaving status=SUCCESS method=NewHirePayrollSaveTest.newHirePayrollDataSaving(java.lang.String)[pri:1, instance:uzio.phix.testScripts.NewHirePayrollSaveTest@6b9651f3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.NewHirePayrollSaveTest -->
+      <class name="uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest@38bc8ab5]" name="getclass" is-config="true" duration-ms="1" started-at="2020-10-19T13:53:58 IST" finished-at="2020-10-19T13:53:58 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest@38bc8ab5]" name="Launch_Browser" is-config="true" duration-ms="10696" started-at="2020-10-19T13:53:58 IST" finished-at="2020-10-19T13:54:08 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=SupplementFlatRateTaxableWageCOTest.SupplementFlatRate(java.lang.String)[pri:1, instance:uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest@38bc8ab5] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="SupplementFlatRate(java.lang.String)[pri:1, instance:uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest@38bc8ab5]" name="SupplementFlatRate" duration-ms="135215" started-at="2020-10-19T13:54:08 IST" description="Execution For Suplement Flat rate &gt; Taxable wage And Validation (impact FIT and SIT) Completed" finished-at="2020-10-19T13:56:24 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SupplementFlatRate -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest@38bc8ab5]" name="getResult" is-config="true" duration-ms="1357" started-at="2020-10-19T13:56:24 IST" finished-at="2020-10-19T13:56:25 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=SupplementFlatRate status=SUCCESS method=SupplementFlatRateTaxableWageCOTest.SupplementFlatRate(java.lang.String)[pri:1, instance:uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest@38bc8ab5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest -->
+      <class name="uzio.phix.testScripts.AddNewHireEECOTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.AddNewHireEECOTest@5bb21b69]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T13:51:12 IST" finished-at="2020-10-19T13:51:12 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.AddNewHireEECOTest@5bb21b69]" name="Launch_Browser" is-config="true" duration-ms="10316" started-at="2020-10-19T13:51:12 IST" finished-at="2020-10-19T13:51:22 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=AddNewHireEECOTest.addNewHireEEByCensusUpload(java.lang.String)[pri:1, instance:uzio.phix.testScripts.AddNewHireEECOTest@5bb21b69] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="addNewHireEEByCensusUpload(java.lang.String)[pri:1, instance:uzio.phix.testScripts.AddNewHireEECOTest@5bb21b69]" name="addNewHireEEByCensusUpload" duration-ms="57209" started-at="2020-10-19T13:51:22 IST" description="Execution For Adding New Hire Employee By Census Upload Completed" finished-at="2020-10-19T13:52:20 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addNewHireEEByCensusUpload -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.AddNewHireEECOTest@5bb21b69]" name="getResult" is-config="true" duration-ms="1418" started-at="2020-10-19T13:52:20 IST" finished-at="2020-10-19T13:52:21 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addNewHireEEByCensusUpload status=SUCCESS method=AddNewHireEECOTest.addNewHireEEByCensusUpload(java.lang.String)[pri:1, instance:uzio.phix.testScripts.AddNewHireEECOTest@5bb21b69] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.AddNewHireEECOTest -->
+      <class name="uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest@687080dc]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T13:56:25 IST" finished-at="2020-10-19T13:56:25 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest@687080dc]" name="Launch_Browser" is-config="true" duration-ms="10613" started-at="2020-10-19T13:56:25 IST" finished-at="2020-10-19T13:56:36 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=VerifyNachaFileForPayrollRunCOTest.verifyNachaFile(java.lang.String)[pri:1, instance:uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest@687080dc] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="verifyNachaFile(java.lang.String)[pri:1, instance:uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest@687080dc]" name="verifyNachaFile" duration-ms="1662424" started-at="2020-10-19T13:56:36 IST" description="Execution For Verifying NACHA File Completed" finished-at="2020-10-19T14:24:18 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNachaFile -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest@687080dc]" name="getResult" is-config="true" duration-ms="1246" started-at="2020-10-19T14:24:18 IST" finished-at="2020-10-19T14:24:19 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyNachaFile status=SUCCESS method=VerifyNachaFileForPayrollRunCOTest.verifyNachaFile(java.lang.String)[pri:1, instance:uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest@687080dc] output={null}]]]>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+<<<<<<< HEAD
+      </class> <!-- uzio.phix.testScripts.PayrollRunIndividualEEGridWATest -->
+      <class name="uzio.phix.testScripts.PayrollRunGridVerificationWATest">
+        <test-method is-config="true" signature="reports()[pri:0, instance:uzio.phix.testScripts.PayrollRunGridVerificationWATest@2053d869]" started-at="2020-10-20T14:04:21 IST" name="reports" finished-at="2020-10-20T14:04:21 IST" duration-ms="357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reports -->
+        <test-method is-config="true" signature="getclass()[pri:0, instance:uzio.phix.testScripts.PayrollRunGridVerificationWATest@2053d869]" started-at="2020-10-20T14:04:21 IST" name="getclass" finished-at="2020-10-20T14:04:21 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method is-config="true" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.PayrollRunGridVerificationWATest@2053d869]" started-at="2020-10-20T14:04:21 IST" name="Launch_Browser" finished-at="2020-10-20T14:04:30 IST" duration-ms="8881" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=PayrollRunGridVerificationWATest.verifyPayrollGrid(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollRunGridVerificationWATest@2053d869] output={null}]]]>
+=======
+      </class> <!-- uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest -->
+    </test> <!-- Add New Hire ,Verify NACHA File And Verify Supplement Flat Rate And Taxable Wage And Run Second Paycheck -->
+    <test name="Modify Employee State And Federal Tax Exemption And Run Third Paycheck" duration-ms="169938" started-at="2020-10-19T14:25:49 IST" finished-at="2020-10-19T14:28:39 IST">
+      <class name="uzio.phix.testScripts.PayrollERLevelExemptionCOTest">
+        <test-method status="PASS" signature="reports()[pri:0, instance:uzio.phix.testScripts.PayrollERLevelExemptionCOTest@7113b13f]" name="reports" is-config="true" duration-ms="210" started-at="2020-10-19T13:06:43 IST" finished-at="2020-10-19T13:06:43 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reports -->
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.PayrollERLevelExemptionCOTest@7113b13f]" name="getclass" is-config="true" duration-ms="0" started-at="2020-10-19T14:25:49 IST" finished-at="2020-10-19T14:25:49 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.PayrollERLevelExemptionCOTest@7113b13f]" name="Launch_Browser" is-config="true" duration-ms="9529" started-at="2020-10-19T14:25:49 IST" finished-at="2020-10-19T14:25:59 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=PayrollERLevelExemptionCOTest.changeERLevelExemption(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollERLevelExemptionCOTest@7113b13f] output={null}]]]>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+<<<<<<< HEAD
+        <test-method signature="verifyPayrollGrid(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollRunGridVerificationWATest@2053d869]" started-at="2020-10-20T14:04:30 IST" name="verifyPayrollGrid" description="Execution For Verify Payroll Grid Completed" finished-at="2020-10-20T14:06:27 IST" duration-ms="117294" status="PASS">
+=======
+        <test-method status="PASS" signature="changeERLevelExemption(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollERLevelExemptionCOTest@7113b13f]" name="changeERLevelExemption" duration-ms="71171" started-at="2020-10-19T14:25:59 IST" description="Execution For Changing Employer Level Exemption Completed" finished-at="2020-10-19T14:27:10 IST">
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+<<<<<<< HEAD
+        </test-method> <!-- verifyPayrollGrid -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.PayrollRunGridVerificationWATest@2053d869]" started-at="2020-10-20T14:06:27 IST" name="getResult" finished-at="2020-10-20T14:06:29 IST" duration-ms="1335" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyPayrollGrid status=SUCCESS method=PayrollRunGridVerificationWATest.verifyPayrollGrid(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollRunGridVerificationWATest@2053d869] output={null}]]]>
+=======
+        </test-method> <!-- changeERLevelExemption -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.PayrollERLevelExemptionCOTest@7113b13f]" name="getResult" is-config="true" duration-ms="1666" started-at="2020-10-19T14:27:10 IST" finished-at="2020-10-19T14:27:12 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=changeERLevelExemption status=SUCCESS method=PayrollERLevelExemptionCOTest.changeERLevelExemption(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollERLevelExemptionCOTest@7113b13f] output={null}]]]>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+<<<<<<< HEAD
+        <test-method is-config="true" signature="closure()[pri:0, instance:uzio.phix.testScripts.PayrollRunGridVerificationWATest@2053d869]" started-at="2020-10-20T14:07:31 IST" name="closure" finished-at="2020-10-20T14:08:08 IST" duration-ms="36558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closure -->
+      </class> <!-- uzio.phix.testScripts.PayrollRunGridVerificationWATest -->
+    </test> <!-- Enter prior payroll setup -->
+=======
+        <test-method status="PASS" signature="closure()[pri:0, instance:uzio.phix.testScripts.PayrollERLevelExemptionCOTest@7113b13f]" name="closure" is-config="true" duration-ms="37089" started-at="2020-10-19T14:28:39 IST" finished-at="2020-10-19T14:29:17 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closure -->
+      </class> <!-- uzio.phix.testScripts.PayrollERLevelExemptionCOTest -->
+      <class name="uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest">
+        <test-method status="PASS" signature="getclass()[pri:0, instance:uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest@45820e51]" name="getclass" is-config="true" duration-ms="1" started-at="2020-10-19T14:27:12 IST" finished-at="2020-10-19T14:27:12 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getclass -->
+        <test-method status="PASS" signature="Launch_Browser(org.testng.ITestResult, java.lang.String)[pri:0, instance:uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest@45820e51]" name="Launch_Browser" is-config="true" duration-ms="9691" started-at="2020-10-19T14:27:12 IST" finished-at="2020-10-19T14:27:22 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=PayrollApproveForThirdPayCheckCOTest.approvePayrollThirdPaycheck(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest@45820e51] output={null}]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch_Browser -->
+        <test-method status="PASS" signature="approvePayrollThirdPaycheck(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest@45820e51]" name="approvePayrollThirdPaycheck" duration-ms="76694" started-at="2020-10-19T14:27:22 IST" description=" Approve Payroll  For Third Paycheck Completed" finished-at="2020-10-19T14:28:38 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QA05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- approvePayrollThirdPaycheck -->
+        <test-method status="PASS" signature="getResult(org.testng.ITestResult)[pri:0, instance:uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest@45820e51]" name="getResult" is-config="true" duration-ms="1184" started-at="2020-10-19T14:28:38 IST" finished-at="2020-10-19T14:28:39 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=approvePayrollThirdPaycheck status=SUCCESS method=PayrollApproveForThirdPayCheckCOTest.approvePayrollThirdPaycheck(java.lang.String)[pri:1, instance:uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest@45820e51] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+      </class> <!-- uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest -->
+    </test> <!-- Modify Employee State And Federal Tax Exemption And Run Third Paycheck -->
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+  </suite> <!-- Suite -->
+</testng-results>

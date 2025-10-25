@@ -1,0 +1,63 @@
+
+package uzio.phix.testScripts;
+
+import org.openqa.selenium.support.PageFactory;
+import org.testng.annotations.Parameters;
+import org.testng.annotations.Test;
+
+import com.aventstack.extentreports.Status;
+import com.aventstack.extentreports.markuputils.ExtentColor;
+import com.aventstack.extentreports.markuputils.MarkupHelper;
+
+import uzio.phix.pageObjects.BrokerHomePageObjects;
+import uzio.phix.pageObjects.CSRAgencyListingPageObjects;
+import uzio.phix.pageObjects.CSRExchangePageObjects;
+import uzio.phix.pageObjects.CSRHomePageObjects;
+import uzio.phix.pageObjects.CSRLoginPageObjects;
+import uzio.phix.pageObjects.MidYearEnrollmentPage;
+import uzio.phix.pageObjects.NewERCreationPage;
+import uzio.phix.utilities.ApplicationCommonFunction;
+import uzio.phix.utilities.BaseTestClass;
+
+
+public class VANewERCreationWithEmailTest extends BaseTestClass {
+
+	@Parameters("Environment")
+	@Test(priority =1 , description = "Execution For Creating New Employer For VA Completed")
+	public void newEmployerCreation(String Environment) throws InterruptedException   {
+		createNode("NewEmployerCreationVA");
+		NewERCreationPage page = PageFactory.initElements(driver, NewERCreationPage.class);
+
+			try {
+				
+
+				CSRLoginPageObjects CSRLogin = PageFactory.initElements(driver, CSRLoginPageObjects.class);
+				CSRLogin.openLoginPage(Environment);
+				CSRLogin.CSRLogin(Environment);
+				CSRHomePageObjects CSRHome = PageFactory.initElements(driver, CSRHomePageObjects.class);
+				CSRHome.enterExchange(Environment);
+				CSRExchangePageObjects CSRExchage = PageFactory.initElements(driver, CSRExchangePageObjects.class);
+				CSRExchage.navigateToAgencyListing();
+				CSRAgencyListingPageObjects CSRagencyList = PageFactory.initElements(driver, CSRAgencyListingPageObjects.class);
+				CSRagencyList.searchAgency(Environment);
+				CSRagencyList.impersonatAgency();
+				BrokerHomePageObjects BR_Home = PageFactory.initElements(driver, BrokerHomePageObjects.class);
+				BR_Home.navigateToEmployersPage();
+				ApplicationCommonFunction function=new ApplicationCommonFunction();
+				int number=function.generateRandomNumber();
+				page.employerCreation("VA State ER","EmployerCreationData",number,"Secondary Work Location");
+				String emailid="uzioemployer"+number+"@mailinator.com";
+				MidYearEnrollmentPage midyearpage=new MidYearEnrollmentPage();
+				midyearpage.checkERRegisterEmailData(Environment, emailid);
+			   				
+			}catch(Exception e) {
+				getScreenshot("PayrollGrid");
+				childTest.log(Status.WARNING, MarkupHelper.createLabel("Unable to create Employee From Grid ", ExtentColor.RED));
+
+			}
+		}
+		
+
+
+	
+}

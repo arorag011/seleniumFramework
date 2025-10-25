@@ -1,0 +1,147 @@
+<html>
+<head>
+<title>TestNG:  Enter payroll setup except prior payroll</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Enter payroll setup except prior payroll</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>5/0/0</td>
+</tr><tr>
+<<<<<<< HEAD
+<td>Started on:</td><td>Mon Oct 19 11:07:46 IST 2020</td>
+</tr>
+<tr><td>Total time:</td><td>1219 seconds (1219741 ms)</td>
+=======
+<td>Started on:</td><td>Mon Oct 19 13:12:13 IST 2020</td>
+</tr>
+<tr><td>Total time:</td><td>1306 seconds (1306363 ms)</td>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<<<<<<< HEAD
+<td title='uzio.phix.testScripts.EmployerPayrollSetupForFL.PayrollCompanyLevelSetup()'><b>PayrollCompanyLevelSetup</b><br>Test class: uzio.phix.testScripts.EmployerPayrollSetupForFL<br>Test method: Setting up company level earnings, deductions and contributions.<br>Parameters: qa05</td>
+<td></td>
+<td>476</td>
+<td>uzio.phix.testScripts.EmployerPayrollSetupForFL@437da279</td></tr>
+<tr>
+<td title='uzio.phix.testScripts.EmployerPayrollSetupForFL.addCompanyBankDetails()'><b>addCompanyBankDetails</b><br>Test class: uzio.phix.testScripts.EmployerPayrollSetupForFL<br>Test method: Adding company account info<br>Parameters: qa05</td>
+<td></td>
+<td>48</td>
+<td>uzio.phix.testScripts.EmployerPayrollSetupForFL@437da279</td></tr>
+<tr>
+<td title='uzio.phix.testScripts.EmployerPayrollSetupForFL.addInfomationForPayrollSetup()'><b>addInfomationForPayrollSetup</b><br>Test class: uzio.phix.testScripts.EmployerPayrollSetupForFL<br>Test method: Entering company, fed tax, state tax, and company account information<br>Parameters: qa05</td>
+<td></td>
+<td>71</td>
+<td>uzio.phix.testScripts.EmployerPayrollSetupForFL@437da279</td></tr>
+<tr>
+<td title='uzio.phix.testScripts.EmployerPayrollSetupForFL.addPayrollCalender()'><b>addPayrollCalender</b><br>Test class: uzio.phix.testScripts.EmployerPayrollSetupForFL<br>Test method: Payroll Calendar Setup<br>Parameters: qa05</td>
+<td></td>
+<td>94</td>
+<td>uzio.phix.testScripts.EmployerPayrollSetupForFL@437da279</td></tr>
+<tr>
+<td title='uzio.phix.testScripts.EmployerPayrollSetupForFL.setupEmployeePayroll()'><b>setupEmployeePayroll</b><br>Test class: uzio.phix.testScripts.EmployerPayrollSetupForFL<br>Test method: Setting up employee payroll setup for each employee and assigning earrnings to every employee based on data provided through excel sheets<br>Parameters: qa05</td>
+<td></td>
+<td>490</td>
+<td>uzio.phix.testScripts.EmployerPayrollSetupForFL@437da279</td></tr>
+=======
+<td title='uzio.phix.testScripts.EmployerPayrollSetupForCO.PayrollCompanyLevelSetup()'><b>PayrollCompanyLevelSetup</b><br>Test class: uzio.phix.testScripts.EmployerPayrollSetupForCO<br>Test method: Setting up company level earnings, deductions and contributions.<br>Parameters: QA05</td>
+<td></td>
+<td>470</td>
+<td>uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb</td></tr>
+<tr>
+<td title='uzio.phix.testScripts.EmployerPayrollSetupForCO.addCompanyBankDetails()'><b>addCompanyBankDetails</b><br>Test class: uzio.phix.testScripts.EmployerPayrollSetupForCO<br>Test method: Adding company account info<br>Parameters: QA05</td>
+<td></td>
+<td>54</td>
+<td>uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb</td></tr>
+<tr>
+<td title='uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest.addEmployeeByCensusUpload()'><b>addEmployeeByCensusUpload</b><br>Test class: uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest<br>Test method: Execution For Adding Employee For CO State By Census Upload, Completed<br>Parameters: QA05</td>
+<td></td>
+<td>51</td>
+<td>uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest@305fd85d</td></tr>
+<tr>
+<td title='uzio.phix.testScripts.EmployerPayrollSetupForCO.addInfomationForPayrollSetup()'><b>addInfomationForPayrollSetup</b><br>Test class: uzio.phix.testScripts.EmployerPayrollSetupForCO<br>Test method: Entering company, fed tax, state tax, and company account information<br>Parameters: QA05</td>
+<td></td>
+<td>78</td>
+<td>uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb</td></tr>
+<tr>
+<td title='uzio.phix.testScripts.EmployerPayrollSetupForCO.addPayrollCalender()'><b>addPayrollCalender</b><br>Test class: uzio.phix.testScripts.EmployerPayrollSetupForCO<br>Test method: Payroll Calendar Setup<br>Parameters: QA05</td>
+<td></td>
+<td>106</td>
+<td>uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb</td></tr>
+<tr>
+<td title='uzio.phix.testScripts.CONewERCreationTest.newEmployerCreation()'><b>newEmployerCreation</b><br>Test class: uzio.phix.testScripts.CONewERCreationTest<br>Test method: Execution For Creating New Employer For CO Completed<br>Parameters: QA05</td>
+<td></td>
+<td>255</td>
+<td>uzio.phix.testScripts.CONewERCreationTest@10bbd20a</td></tr>
+<tr>
+<td title='uzio.phix.testScripts.EmployerPayrollSetupForCO.setupEmployeePayroll()'><b>setupEmployeePayroll</b><br>Test class: uzio.phix.testScripts.EmployerPayrollSetupForCO<br>Test method: Setting up employee payroll setup for each employee and assigning earrnings to every employee based on data provided through excel sheets<br>Parameters: QA05</td>
+<td></td>
+<td>540</td>
+<td>uzio.phix.testScripts.EmployerPayrollSetupForCO@33c7e1bb</td></tr>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+</table><p>
+</body>
+</html>

@@ -1,0 +1,1 @@
+curl -X "GET"  "https://teamadmin-api-external.internal.hcphix.com/api/organization/kb/getCompanyDetails"   -H "accept: */*" -H "Authorization: Basic OTQ5MDBkYmUtODE4YS00YTUwLWFjNmMtNDM2ODRlZjdiYjU2Og=="

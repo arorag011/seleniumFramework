@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<parameter name="Environment" value="uat" />
+	<parameter name="browser" value="chrome"></parameter>
+	<listeners>
+	<listener class-name="uzio.phix.listeners.EnvReaderListener"></listener>
+	</listeners>
+	<test name="Time Tracking Functionality Sanity Suite">
+	<classes>
+	      
+			<class name="uzio.phix.testScripts.ProductionTimeTrackingTest" >
+			<methods>
+				<include name="timeTrackingByEmployerAdmin"></include>
+			</methods>
+			</class>
+	</classes>
+	</test>
+	
+	<test name="Time Tracking Functionality EE Portal Sanity Suite">
+	<classes>
+	      
+			<class name="uzio.phix.testScripts.UATTimeTrackingEESanityTest" />
+	</classes>
+	</test>
+	
+	<test name="Time Tracking Approve Functionality Sanity Suite">
+	<classes>
+	      
+			<class name="uzio.phix.testScripts.ProductionTimeTrackingTest" >
+			<methods>
+				<include name="approveTimetrackinghours"></include>
+			</methods>
+			</class>
+	</classes>
+	</test>
+	
+	
+	
+</suite> <!-- Suite -->
+ 

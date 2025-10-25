@@ -1,0 +1,36 @@
+<h2>Methods that were not run</h2><table>
+<<<<<<< HEAD
+=======
+<tr><td>uzio.phix.testScripts.EmployerPayrollSetupForCO.priorPayrollSetup<br/>&nbsp;&nbsp;&nbsp;&nbsp;<i>Entering prior payroll data</i></td></tr>
+<tr><td>uzio.phix.testScripts.CSRFlow.CSREmployerPayrollAccess<br/>&nbsp;&nbsp;&nbsp;&nbsp;<i>CSR providing payroll access to employer</i></td></tr>
+<tr><td>uzio.phix.testScripts.EmployerPayrollSetupForCO.PayrollCompanyLevelSetup<br/>&nbsp;&nbsp;&nbsp;&nbsp;<i>Setting up company level earnings, deductions and contributions.</i></td></tr>
+<tr><td>uzio.phix.testScripts.EmployerPayrollSetupForCO.setupEmployeePayroll<br/>&nbsp;&nbsp;&nbsp;&nbsp;<i>Setting up employee payroll setup for each employee and assigning earrnings to every employee based on data provided through excel sheets</i></td></tr>
+<tr><td>uzio.phix.testScripts.EmployerPayrollSetupForCO.addCompanyBankDetails<br/>&nbsp;&nbsp;&nbsp;&nbsp;<i>Adding company account info</i></td></tr>
+<tr><td>uzio.phix.testScripts.EmployerPayrollSetupForCO.addPayrollCalender<br/>&nbsp;&nbsp;&nbsp;&nbsp;<i>Payroll Calendar Setup</i></td></tr>
+<tr><td>uzio.phix.testScripts.EmployerPayrollSetupForCO.addInfomationForPayrollSetup<br/>&nbsp;&nbsp;&nbsp;&nbsp;<i>Entering company, fed tax, state tax, and company account information</i></td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.closure</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.closure</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.closure</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.closure</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.closure</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.closure</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.closure</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.reports</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.reports</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.reports</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.reports</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.reports</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.reports</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.reports</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.reports</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.reports</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.reports</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.reports</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.closure</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.closure</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.closure</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.closure</td></tr>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+<tr><td>uzio.phix.utilities.BaseTestClass.reports</td></tr>
+<tr><td>uzio.phix.utilities.BaseTestClass.closure</td></tr>
+</table>

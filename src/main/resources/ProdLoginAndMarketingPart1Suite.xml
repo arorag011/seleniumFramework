@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<parameter name="Environment" value="production" />
+	<parameter name="browser" value="chrome"></parameter>
+	<listeners>
+	<listener class-name="uzio.phix.listeners.EnvReaderListener"></listener>
+	</listeners>
+	
+	  <test name=" Production Redirect from UZIO portal to BR ER and EE Portal">
+	<classes>
+	      
+			<class name="uzio.phix.testScripts.ProductionUZIOERAndEEAndBRRedirectionTest" />
+	</classes>
+	</test>
+	
+ <test name="CP Production Login Valid And Invalid Test cases for for BR ER And EE">
+	<classes>
+	      
+			<class name="uzio.phix.testScripts.CPProductionERAndEEAndBRLoginTest" />
+				
+	</classes>
+	</test>
+		 <test name="CP Production For Validating Linkedin Google and enterprise application login Test cases">
+	<classes>
+	      
+			<class name="uzio.phix.testScripts.CPProductionValidateLinkAndSocialSiteLogintest" />
+					
+	</classes>
+	</test>  
+<test name="CP Production Change UserName for BR ER And EE">
+	<classes>
+	      
+			<class name="uzio.phix.testScripts.CPProductionChangedUserNameForBRERAndEETest" />
+	</classes>
+	</test>
+	
+
+	<test name="CP Production Sanity  Change Password for BR ER And EE">
+	<classes>
+	      
+			<class name="uzio.phix.testScripts.CPProductionChangePasswordForBRERAndEETest" />
+	</classes>
+	</test> 
+	
+	 <test name="Reset Data for Login BR ER EE for Prod">
+	<classes>
+	      
+			<class name="uzio.phix.testScripts.CPProductionRenamedChangedUserNameForBRERAndEETest" />
+	</classes>
+	</test> 
+	
+	
+
+</suite> <!-- Suite -->
+ 

@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" />
+    <script type="text/javascript" src="jquery-1.7.1.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>
+    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" class="collapse-all-link" title="Collapse/expand all the suites">
+          <img class="collapse-all-icon" src="collapseall.gif">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" class="navigator-link" panel-name="suite-Suite">
+              <span class="suite-name border-passed">Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="test-xml-Suite">
+                    <span>C:\Automation 7.3\qaautomationframework\src\main\resources\PayrollRunForCO.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="testlist-Suite">
+                    <span class="test-stats">8 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="group-Suite">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="times-Suite">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="reporter-Suite">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="ignored-methods-Suite">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" class="navigator-link " panel-name="chronological-Suite">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+<<<<<<< HEAD
+                    <span class="method-stats">2 methods,   2 passed</span>
+=======
+                    <span class="method-stats">24 methods,   24 passed</span>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods passed suite-Suite"> (hide)</a> <!-- hide-methods passed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods passed suite-Suite"> (show)</a> <!-- show-methods passed suite-Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Suite">
+                      <span>
+<<<<<<< HEAD
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="uzio.phix.testScripts.PayrollRunIndividualEEGridWATest" class="method navigator-link" hash-for-method="verifyEEPayrollGrid(QA05)">verifyEEPayrollGrid(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="uzio.phix.testScripts.PayrollRunGridVerificationWATest" class="method navigator-link" hash-for-method="verifyPayrollGrid(QA05)">verifyPayrollGrid(QA05)</a> <!-- method navigator-link -->
+=======
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.EmployerPayrollSetupForCO" hash-for-method="PayrollCompanyLevelSetup(QA05)">PayrollCompanyLevelSetup(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest" hash-for-method="SupplementFlatRate(QA05)">SupplementFlatRate(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.EmployerPayrollSetupForCO" hash-for-method="addCompanyBankDetails(QA05)">addCompanyBankDetails(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest" hash-for-method="addEmployeeByCensusUpload(QA05)">addEmployeeByCensusUpload(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.EmployerPayrollSetupForCO" hash-for-method="addInfomationForPayrollSetup(QA05)">addInfomationForPayrollSetup(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.AddNewHireEECOTest" hash-for-method="addNewHireEEByCensusUpload(QA05)">addNewHireEEByCensusUpload(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.EmployerPayrollSetupForCO" hash-for-method="addPayrollCalender(QA05)">addPayrollCalender(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.PayrollCLLevelEarningTest" hash-for-method="addearningatCLLevel(QA05)">addearningatCLLevel(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest" hash-for-method="approvePayroll(QA05)">approvePayroll(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest" hash-for-method="approvePayrollSecondPaycheck(QA05)">approvePayrollSecondPaycheck(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest" hash-for-method="approvePayrollThirdPaycheck(QA05)">approvePayrollThirdPaycheck(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.PayrollERLevelExemptionCOTest" hash-for-method="changeERLevelExemption(QA05)">changeERLevelExemption(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.PayrollEEChangeFITTest" hash-for-method="changeFITatEELevel(QA05)">changeFITatEELevel(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.CSRFlow" hash-for-method="csrApprovingBankAccount(QA05)">csrApprovingBankAccount(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.PayrollEEContributionAndDeductionTest" hash-for-method="deuctionAndContributionAtEE(QA05)">deuctionAndContributionAtEE(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest" hash-for-method="modifyHourlyPayType(QA05)">modifyHourlyPayType(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.CONewERCreationTest" hash-for-method="newEmployerCreation(QA05)">newEmployerCreation(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.NewHirePayrollSaveTest" hash-for-method="newHirePayrollDataSaving(QA05)">newHirePayrollDataSaving(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.EmployerPayrollSetupForCO" hash-for-method="priorPayrollSetup(QA05)">priorPayrollSetup(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.EmployerPayrollSetupForCO" hash-for-method="setupEmployeePayroll(QA05)">setupEmployeePayroll(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.TerminateEETest" hash-for-method="terminateEmployee(QA05)">terminateEmployee(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest" hash-for-method="verifyEEPayrollGrid(QA05)">verifyEEPayrollGrid(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest" hash-for-method="verifyNachaFile(QA05)">verifyNachaFile(QA05)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Suite" title="uzio.phix.testScripts.PayrollRunGridVerificationCOTest" hash-for-method="verifyPayrollGrid(QA05)">verifyPayrollGrid(QA05)</a> <!-- method navigator-link -->
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Suite" class="panel Suite">
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+<<<<<<< HEAD
+              <span class="class-name">uzio.phix.testScripts.PayrollRunGridVerificationWATest</span>
+=======
+              <span class="class-name">uzio.phix.testScripts.CONewERCreationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="newEmployerCreation(QA05)">
+                  </a> <!-- newEmployerCreation(QA05) -->
+                  <span class="method-name">newEmployerCreation</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Creating New Employer For CO Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="SupplementFlatRate(QA05)">
+                  </a> <!-- SupplementFlatRate(QA05) -->
+                  <span class="method-name">SupplementFlatRate</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Suplement Flat rate > Taxable wage And Validation (impact FIT and SIT) Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyEEPayrollGrid(QA05)">
+                  </a> <!-- verifyEEPayrollGrid(QA05) -->
+                  <span class="method-name">verifyEEPayrollGrid</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Verify individual EE Payroll Grid Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.NewHirePayrollSaveTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="newHirePayrollDataSaving(QA05)">
+                  </a> <!-- newHirePayrollDataSaving(QA05) -->
+                  <span class="method-name">newHirePayrollDataSaving</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For New Hire Payroll Saving Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.PayrollEEContributionAndDeductionTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="deuctionAndContributionAtEE(QA05)">
+                  </a> <!-- deuctionAndContributionAtEE(QA05) -->
+                  <span class="method-name">deuctionAndContributionAtEE</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Add Deuction And Contribution At EE Level Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNachaFile(QA05)">
+                  </a> <!-- verifyNachaFile(QA05) -->
+                  <span class="method-name">verifyNachaFile</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Verifying NACHA File Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.AddNewHireEECOTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addNewHireEEByCensusUpload(QA05)">
+                  </a> <!-- addNewHireEEByCensusUpload(QA05) -->
+                  <span class="method-name">addNewHireEEByCensusUpload</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Adding New Hire Employee By Census Upload Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.CSRFlow</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="csrApprovingBankAccount(QA05)">
+                  </a> <!-- csrApprovingBankAccount(QA05) -->
+                  <span class="method-name">csrApprovingBankAccount</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Editing company bank account)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.PayrollCLLevelEarningTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addearningatCLLevel(QA05)">
+                  </a> <!-- addearningatCLLevel(QA05) -->
+                  <span class="method-name">addearningatCLLevel</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Adding earning at CL Level Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="approvePayrollThirdPaycheck(QA05)">
+                  </a> <!-- approvePayrollThirdPaycheck(QA05) -->
+                  <span class="method-name">approvePayrollThirdPaycheck</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+( Approve Payroll  For Third Paycheck Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.PayrollEEChangeFITTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="changeFITatEELevel(QA05)">
+                  </a> <!-- changeFITatEELevel(QA05) -->
+                  <span class="method-name">changeFITatEELevel</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Changing FIT Other Tax Exemption Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.EmployerPayrollSetupForCO</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="PayrollCompanyLevelSetup(QA05)">
+                  </a> <!-- PayrollCompanyLevelSetup(QA05) -->
+                  <span class="method-name">PayrollCompanyLevelSetup</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Setting up company level earnings, deductions and contributions.)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="addCompanyBankDetails(QA05)">
+                  </a> <!-- addCompanyBankDetails(QA05) -->
+                  <span class="method-name">addCompanyBankDetails</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Adding company account info)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="addInfomationForPayrollSetup(QA05)">
+                  </a> <!-- addInfomationForPayrollSetup(QA05) -->
+                  <span class="method-name">addInfomationForPayrollSetup</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Entering company, fed tax, state tax, and company account information)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="addPayrollCalender(QA05)">
+                  </a> <!-- addPayrollCalender(QA05) -->
+                  <span class="method-name">addPayrollCalender</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Payroll Calendar Setup)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="priorPayrollSetup(QA05)">
+                  </a> <!-- priorPayrollSetup(QA05) -->
+                  <span class="method-name">priorPayrollSetup</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Entering prior payroll data)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="setupEmployeePayroll(QA05)">
+                  </a> <!-- setupEmployeePayroll(QA05) -->
+                  <span class="method-name">setupEmployeePayroll</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Setting up employee payroll setup for each employee and assigning earrnings to every employee based on data provided through excel sheets)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.TerminateEETest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="terminateEmployee(QA05)">
+                  </a> <!-- terminateEmployee(QA05) -->
+                  <span class="method-name">terminateEmployee</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Terminating Single Employee Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.PayrollERLevelExemptionCOTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="changeERLevelExemption(QA05)">
+                  </a> <!-- changeERLevelExemption(QA05) -->
+                  <span class="method-name">changeERLevelExemption</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Changing Employer Level Exemption Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addEmployeeByCensusUpload(QA05)">
+                  </a> <!-- addEmployeeByCensusUpload(QA05) -->
+                  <span class="method-name">addEmployeeByCensusUpload</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Adding Employee For CO State By Census Upload, Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="approvePayroll(QA05)">
+                  </a> <!-- approvePayroll(QA05) -->
+                  <span class="method-name">approvePayroll</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+( Approve Payroll  And verify Last Payroll Run)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="modifyHourlyPayType(QA05)">
+                  </a> <!-- modifyHourlyPayType(QA05) -->
+                  <span class="method-name">modifyHourlyPayType</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Modify employee paytype and pay rate Completed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest</span>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+<<<<<<< HEAD
+                  <a name="verifyPayrollGrid(QA05)">
+                  </a> <!-- verifyPayrollGrid(QA05) -->
+                  <span class="method-name">verifyPayrollGrid</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Verify Payroll Grid Completed)                  </em>
+=======
+                  <a name="approvePayrollSecondPaycheck(QA05)">
+                  </a> <!-- approvePayrollSecondPaycheck(QA05) -->
+                  <span class="method-name">approvePayrollSecondPaycheck</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+( Approve Payroll  For Second Paycheck Completed)                  </em>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+<<<<<<< HEAD
+              <span class="class-name">uzio.phix.testScripts.PayrollRunIndividualEEGridWATest</span>
+=======
+              <span class="class-name">uzio.phix.testScripts.PayrollRunGridVerificationCOTest</span>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+<<<<<<< HEAD
+                  <a name="verifyEEPayrollGrid(QA05)">
+                  </a> <!-- verifyEEPayrollGrid(QA05) -->
+                  <span class="method-name">verifyEEPayrollGrid</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Verify individual EE Payroll Grid Completed)                  </em>
+=======
+                  <a name="verifyPayrollGrid(QA05)">
+                  </a> <!-- verifyPayrollGrid(QA05) -->
+                  <span class="method-name">verifyPayrollGrid</span>
+                  <span class="parameters">(QA05)</span>
+                  <em>
+(Execution For Verify Payroll Grid Completed)                  </em>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+        </div> <!-- panel Suite -->
+        <div panel-name="test-xml-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Automation 7.3\qaautomationframework\src\main\resources\PayrollRunForCO.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite guice-stage=&quot;DEVELOPMENT&quot; name=&quot;Suite&quot;&gt;
+  &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
+  &lt;parameter name=&quot;Environment&quot; value=&quot;QA05&quot;/&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;uzio.phix.listeners.EnvReaderListener&quot;/&gt;
+  &lt;/listeners&gt;
+<<<<<<< HEAD
+  &lt;test thread-count=&quot;5&quot; name=&quot;Enter prior payroll setup&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.PayrollRunGridVerificationWATest&quot;/&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.PayrollRunIndividualEEGridWATest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Enter prior payroll setup --&gt;
+=======
+  &lt;test thread-count=&quot;5&quot; name=&quot;Creating New employer and Uzio Payroll Access For CO State&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.CONewERCreationTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Creating New employer and Uzio Payroll Access For CO State --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Adding CO state EE By census Upload&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Adding CO state EE By census Upload --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Enter payroll setup except prior payroll&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.EmployerPayrollSetupForCO&quot;&gt;
+        &lt;methods&gt;
+          &lt;exclude name=&quot;priorPayrollSetup&quot;/&gt;
+        &lt;/methods&gt;
+      &lt;/class&gt; &lt;!-- uzio.phix.testScripts.EmployerPayrollSetupForCO --&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Enter payroll setup except prior payroll --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Approve from CSR&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.CSRFlow&quot;&gt;
+        &lt;methods&gt;
+          &lt;exclude name=&quot;CSREmployerPayrollAccess&quot;/&gt;
+        &lt;/methods&gt;
+      &lt;/class&gt; &lt;!-- uzio.phix.testScripts.CSRFlow --&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Approve from CSR --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Enter prior payroll setup&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.EmployerPayrollSetupForCO&quot;&gt;
+        &lt;methods&gt;
+          &lt;include name=&quot;priorPayrollSetup&quot;/&gt;
+        &lt;/methods&gt;
+      &lt;/class&gt; &lt;!-- uzio.phix.testScripts.EmployerPayrollSetupForCO --&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Enter prior payroll setup --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Modify Grid And Verify Payroll Run Grid&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest&quot;/&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.PayrollEEContributionAndDeductionTest&quot;/&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.PayrollEEChangeFITTest&quot;/&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.PayrollCLLevelEarningTest&quot;/&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.PayrollRunGridVerificationCOTest&quot;/&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest&quot;/&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest&quot;/&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.TerminateEETest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Modify Grid And Verify Payroll Run Grid --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Add New Hire ,Verify NACHA File And Verify Supplement Flat Rate And Taxable Wage And Run Second Paycheck&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.AddNewHireEECOTest&quot;/&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.NewHirePayrollSaveTest&quot;/&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest&quot;/&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest&quot;/&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Add New Hire ,Verify NACHA File And Verify Supplement Flat Rate And Taxable Wage And Run Second Paycheck --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Modify Employee State And Federal Tax Exemption And Run Third Paycheck&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.PayrollERLevelExemptionCOTest&quot;/&gt;
+      &lt;class name=&quot;uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Modify Employee State And Federal Tax Exemption And Run Third Paycheck --&gt;
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+&lt;/suite&gt; &lt;!-- Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+<<<<<<< HEAD
+                <span class="test-name">Enter prior payroll setup (2 classes)</span>
+=======
+                <span class="test-name">Creating New employer and Uzio Payroll Access For CO State (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Adding CO state EE By census Upload (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Enter payroll setup except prior payroll (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Approve from CSR (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Enter prior payroll setup (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Modify Grid And Verify Payroll Run Grid (8 classes)</span>
+              </li>
+              <li>
+                <span class="test-name">Add New Hire ,Verify NACHA File And Verify Supplement Flat Rate And Taxable Wage And Run Second Paycheck (5 classes)</span>
+              </li>
+              <li>
+                <span class="test-name">Modify Employee State And Federal Tax Exemption And Run Third Paycheck (2 classes)</span>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Suite');
+function tableData_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+<<<<<<< HEAD
+data.addRows(2);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'verifyPayrollGrid')
+data.setCell(0, 2, 'uzio.phix.testScripts.PayrollRunGridVerificationWATest')
+data.setCell(0, 3, 117294);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'verifyEEPayrollGrid')
+data.setCell(1, 2, 'uzio.phix.testScripts.PayrollRunIndividualEEGridWATest')
+data.setCell(1, 3, 51933);
+=======
+data.addRows(24);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'verifyNachaFile')
+data.setCell(0, 2, 'uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest')
+data.setCell(0, 3, 1662424);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'setupEmployeePayroll')
+data.setCell(1, 2, 'uzio.phix.testScripts.EmployerPayrollSetupForCO')
+data.setCell(1, 3, 540103);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'PayrollCompanyLevelSetup')
+data.setCell(2, 2, 'uzio.phix.testScripts.EmployerPayrollSetupForCO')
+data.setCell(2, 3, 470281);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'newEmployerCreation')
+data.setCell(3, 2, 'uzio.phix.testScripts.CONewERCreationTest')
+data.setCell(3, 3, 255629);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'deuctionAndContributionAtEE')
+data.setCell(4, 2, 'uzio.phix.testScripts.PayrollEEContributionAndDeductionTest')
+data.setCell(4, 3, 145873);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'addearningatCLLevel')
+data.setCell(5, 2, 'uzio.phix.testScripts.PayrollCLLevelEarningTest')
+data.setCell(5, 3, 138112);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'SupplementFlatRate')
+data.setCell(6, 2, 'uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest')
+data.setCell(6, 3, 135215);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'modifyHourlyPayType')
+data.setCell(7, 2, 'uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest')
+data.setCell(7, 3, 128868);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'addPayrollCalender')
+data.setCell(8, 2, 'uzio.phix.testScripts.EmployerPayrollSetupForCO')
+data.setCell(8, 3, 106386);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'csrApprovingBankAccount')
+data.setCell(9, 2, 'uzio.phix.testScripts.CSRFlow')
+data.setCell(9, 3, 106309);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'verifyPayrollGrid')
+data.setCell(10, 2, 'uzio.phix.testScripts.PayrollRunGridVerificationCOTest')
+data.setCell(10, 3, 97840);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'newHirePayrollDataSaving')
+data.setCell(11, 2, 'uzio.phix.testScripts.NewHirePayrollSaveTest')
+data.setCell(11, 3, 84746);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'approvePayrollSecondPaycheck')
+data.setCell(12, 2, 'uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest')
+data.setCell(12, 3, 79498);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'addInfomationForPayrollSetup')
+data.setCell(13, 2, 'uzio.phix.testScripts.EmployerPayrollSetupForCO')
+data.setCell(13, 3, 78774);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'approvePayrollThirdPaycheck')
+data.setCell(14, 2, 'uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest')
+data.setCell(14, 3, 76694);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'priorPayrollSetup')
+data.setCell(15, 2, 'uzio.phix.testScripts.EmployerPayrollSetupForCO')
+data.setCell(15, 3, 71438);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'changeERLevelExemption')
+data.setCell(16, 2, 'uzio.phix.testScripts.PayrollERLevelExemptionCOTest')
+data.setCell(16, 3, 71171);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'changeFITatEELevel')
+data.setCell(17, 2, 'uzio.phix.testScripts.PayrollEEChangeFITTest')
+data.setCell(17, 3, 60473);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'addNewHireEEByCensusUpload')
+data.setCell(18, 2, 'uzio.phix.testScripts.AddNewHireEECOTest')
+data.setCell(18, 3, 57209);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'terminateEmployee')
+data.setCell(19, 2, 'uzio.phix.testScripts.TerminateEETest')
+data.setCell(19, 3, 57040);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'verifyEEPayrollGrid')
+data.setCell(20, 2, 'uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest')
+data.setCell(20, 3, 54905);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'addCompanyBankDetails')
+data.setCell(21, 2, 'uzio.phix.testScripts.EmployerPayrollSetupForCO')
+data.setCell(21, 3, 54724);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'approvePayroll')
+data.setCell(22, 2, 'uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest')
+data.setCell(22, 3, 54563);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'addEmployeeByCensusUpload')
+data.setCell(23, 2, 'uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest')
+data.setCell(23, 3, 51031);
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
+return data;
+}
+              </script>
+<<<<<<< HEAD
+              <span class="suite-total-time">Total running time: 2 minutes</span>
+=======
+              <span class="suite-total-time">Total running time: 1 hours</span>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+              <div id="times-div-Suite">
+              </div> <!-- times-div-Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+<<<<<<< HEAD
+            <span class="header-content">2 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.PayrollRunIndividualEEGridWATest</span>
+=======
+            <span class="header-content">31 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">reports</span>
+                <br/>
+                <span class="ignored-method-name">closure</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">reports</span>
+                <br/>
+                <span class="ignored-method-name">closure</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.NewHirePayrollSaveTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">reports</span>
+                <br/>
+                <span class="ignored-method-name">closure</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.PayrollEEContributionAndDeductionTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">reports</span>
+                <br/>
+                <span class="ignored-method-name">closure</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">reports</span>
+                <br/>
+                <span class="ignored-method-name">closure</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.CSRFlow</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">CSREmployerPayrollAccess</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.PayrollCLLevelEarningTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">reports</span>
+                <br/>
+                <span class="ignored-method-name">closure</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">reports</span>
+                <br/>
+                <span class="ignored-method-name">closure</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.PayrollEEChangeFITTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">reports</span>
+                <br/>
+                <span class="ignored-method-name">closure</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.EmployerPayrollSetupForCO</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">PayrollCompanyLevelSetup</span>
+                <br/>
+                <span class="ignored-method-name">setupEmployeePayroll</span>
+                <br/>
+                <span class="ignored-method-name">addCompanyBankDetails</span>
+                <br/>
+                <span class="ignored-method-name">addPayrollCalender</span>
+                <br/>
+                <span class="ignored-method-name">priorPayrollSetup</span>
+                <br/>
+                <span class="ignored-method-name">addInfomationForPayrollSetup</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.TerminateEETest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">reports</span>
+                <br/>
+                <span class="ignored-method-name">closure</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">reports</span>
+                <br/>
+                <span class="ignored-method-name">closure</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">reports</span>
+                <br/>
+                <span class="ignored-method-name">closure</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">uzio.phix.testScripts.PayrollRunGridVerificationCOTest</span>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">reports</span>
+                <br/>
+                <span class="ignored-method-name">closure</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+<<<<<<< HEAD
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollRunGridVerificationWATest</div> <!-- chronological-class-name -->
+=======
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollERLevelExemptionCOTest</div> <!-- chronological-class-name -->
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+              <div class="configuration-suite before">
+                <span class="method-name">reports</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.CONewERCreationTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">236 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=CONewERCreationTest.newEmployerCreation(java.lang.Stri...)</span>
+                <span class="method-start">255 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">newEmployerCreation(QA05)</span>
+                <span class="method-start">11347 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=newEmployerCreation status=SUCCESS method=CONewERCreationTest.newEmployerCreation(j...)</span>
+                <span class="method-start">266991 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.AddEmployeeByCensusUploadForCOTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">268557 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=AddEmployeeByCensusUploadForCOTest.addEmployeeByCensus...)</span>
+                <span class="method-start">268558 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addEmployeeByCensusUpload(QA05)</span>
+                <span class="method-start">277772 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=addEmployeeByCensusUpload status=SUCCESS method=AddEmployeeByCensusUploadForCOTest....)</span>
+                <span class="method-start">328807 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.EmployerPayrollSetupForCO</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">330597 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=EmployerPayrollSetupForCO.PayrollCompanyLevelSetup(jav...)</span>
+                <span class="method-start">330597 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">PayrollCompanyLevelSetup(QA05)</span>
+                <span class="method-start">340111 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=PayrollCompanyLevelSetup status=SUCCESS method=EmployerPayrollSetupForCO.PayrollCom...)</span>
+                <span class="method-start">810394 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=EmployerPayrollSetupForCO.setupEmployeePayroll(java.la...)</span>
+                <span class="method-start">811848 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">setupEmployeePayroll(QA05)</span>
+                <span class="method-start">822739 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=setupEmployeePayroll status=SUCCESS method=EmployerPayrollSetupForCO.setupEmployeeP...)</span>
+                <span class="method-start">1362844 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=EmployerPayrollSetupForCO.addPayrollCalender(java.lang...)</span>
+                <span class="method-start">1364104 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addPayrollCalender(QA05)</span>
+                <span class="method-start">1373351 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=addPayrollCalender status=SUCCESS method=EmployerPayrollSetupForCO.addPayrollCalend...)</span>
+                <span class="method-start">1479740 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=EmployerPayrollSetupForCO.addInfomationForPayrollSetup...)</span>
+                <span class="method-start">1481353 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addInfomationForPayrollSetup(QA05)</span>
+                <span class="method-start">1490839 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=addInfomationForPayrollSetup status=SUCCESS method=EmployerPayrollSetupForCO.addInf...)</span>
+                <span class="method-start">1569616 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=EmployerPayrollSetupForCO.addCompanyBankDetails(java.l...)</span>
+                <span class="method-start">1571212 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addCompanyBankDetails(QA05)</span>
+                <span class="method-start">1580874 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=addCompanyBankDetails status=SUCCESS method=EmployerPayrollSetupForCO.addCompanyBan...)</span>
+                <span class="method-start">1635601 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.CSRFlow</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">1637144 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=CSRFlow.csrApprovingBankAccount(java.lang.String)[pri:...)</span>
+                <span class="method-start">1637144 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">csrApprovingBankAccount(QA05)</span>
+                <span class="method-start">1647006 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=csrApprovingBankAccount status=SUCCESS method=CSRFlow.csrApprovingBankAccount(java....)</span>
+                <span class="method-start">1753318 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.EmployerPayrollSetupForCO</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">1754735 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=EmployerPayrollSetupForCO.priorPayrollSetup(java.lang....)</span>
+                <span class="method-start">1754735 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">priorPayrollSetup(QA05)</span>
+                <span class="method-start">1764291 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=priorPayrollSetup status=SUCCESS method=EmployerPayrollSetupForCO.priorPayrollSetup...)</span>
+                <span class="method-start">1835735 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollEERegularPayTypeChangeTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">1837507 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=PayrollEERegularPayTypeChangeTest.modifyHourlyPayType(...)</span>
+                <span class="method-start">1837508 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">modifyHourlyPayType(QA05)</span>
+                <span class="method-start">1847437 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=modifyHourlyPayType status=SUCCESS method=PayrollEERegularPayTypeChangeTest.modifyH...)</span>
+                <span class="method-start">1976315 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollEEContributionAndDeductionTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">1978049 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=PayrollEEContributionAndDeductionTest.deuctionAndContr...)</span>
+                <span class="method-start">1978050 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">deuctionAndContributionAtEE(QA05)</span>
+                <span class="method-start">1987669 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=deuctionAndContributionAtEE status=SUCCESS method=PayrollEEContributionAndDeduction...)</span>
+                <span class="method-start">2133544 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollEEChangeFITTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">2134769 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=PayrollEEChangeFITTest.changeFITatEELevel(java.lang.St...)</span>
+                <span class="method-start">2134770 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">changeFITatEELevel(QA05)</span>
+                <span class="method-start">2144813 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=changeFITatEELevel status=SUCCESS method=PayrollEEChangeFITTest.changeFITatEELevel(...)</span>
+                <span class="method-start">2205287 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollCLLevelEarningTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">2206803 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=PayrollCLLevelEarningTest.addearningatCLLevel(java.lan...)</span>
+                <span class="method-start">2206803 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addearningatCLLevel(QA05)</span>
+                <span class="method-start">2217048 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=addearningatCLLevel status=SUCCESS method=PayrollCLLevelEarningTest.addearningatCLL...)</span>
+                <span class="method-start">2355161 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollRunGridVerificationCOTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">2356815 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=PayrollRunGridVerificationCOTest.verifyPayrollGrid(jav...)</span>
+                <span class="method-start">2356816 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyPayrollGrid(QA05)</span>
+                <span class="method-start">2366648 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=verifyPayrollGrid status=SUCCESS method=PayrollRunGridVerificationCOTest.verifyPayr...)</span>
+                <span class="method-start">2464489 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollRunIndividualEEGridCOTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">2465677 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=PayrollRunIndividualEEGridCOTest.verifyEEPayrollGrid(j...)</span>
+                <span class="method-start">2465677 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyEEPayrollGrid(QA05)</span>
+                <span class="method-start">2475765 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=verifyEEPayrollGrid status=SUCCESS method=PayrollRunIndividualEEGridCOTest.verifyEE...)</span>
+                <span class="method-start">2530672 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollApproveAndLastPayrollCOTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">2532209 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=PayrollApproveAndLastPayrollCOTest.approvePayroll(java...)</span>
+                <span class="method-start">2532210 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">approvePayroll(QA05)</span>
+                <span class="method-start">2544285 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=approvePayroll status=SUCCESS method=PayrollApproveAndLastPayrollCOTest.approvePayr...)</span>
+                <span class="method-start">2598849 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.TerminateEETest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">2600196 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=TerminateEETest.terminateEmployee(java.lang.String)[pr...)</span>
+                <span class="method-start">2600196 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">terminateEmployee(QA05)</span>
+                <span class="method-start">2610790 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=terminateEmployee status=SUCCESS method=TerminateEETest.terminateEmployee(java.lang...)</span>
+                <span class="method-start">2667832 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.AddNewHireEECOTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">2669477 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=AddNewHireEECOTest.addNewHireEEByCensusUpload(java.lan...)</span>
+                <span class="method-start">2669478 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addNewHireEEByCensusUpload(QA05)</span>
+                <span class="method-start">2679794 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=addNewHireEEByCensusUpload status=SUCCESS method=AddNewHireEECOTest.addNewHireEEByC...)</span>
+                <span class="method-start">2737004 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.NewHirePayrollSaveTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">2738422 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=NewHirePayrollSaveTest.newHirePayrollDataSaving(java.l...)</span>
+                <span class="method-start">2738423 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">newHirePayrollDataSaving(QA05)</span>
+                <span class="method-start">2748927 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=newHirePayrollDataSaving status=SUCCESS method=NewHirePayrollSaveTest.newHirePayrol...)</span>
+                <span class="method-start">2833675 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.SupplementFlatRateTaxableWageCOTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">2835067 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=SupplementFlatRateTaxableWageCOTest.SupplementFlatRate...)</span>
+                <span class="method-start">2835068 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SupplementFlatRate(QA05)</span>
+                <span class="method-start">2845764 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=SupplementFlatRate status=SUCCESS method=SupplementFlatRateTaxableWageCOTest.Supple...)</span>
+                <span class="method-start">2980980 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.VerifyNachaFileForPayrollRunCOTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">2982338 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=VerifyNachaFileForPayrollRunCOTest.verifyNachaFile(jav...)</span>
+                <span class="method-start">2982339 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyNachaFile(QA05)</span>
+                <span class="method-start">2992952 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=verifyNachaFile status=SUCCESS method=VerifyNachaFileForPayrollRunCOTest.verifyNach...)</span>
+                <span class="method-start">4655378 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollApproveForSecondPayCheckTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">4656624 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=PayrollApproveForSecondPayCheckTest.approvePayrollSeco...)</span>
+                <span class="method-start">4656624 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">approvePayrollSecondPaycheck(QA05)</span>
+                <span class="method-start">4666121 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=approvePayrollSecondPaycheck status=SUCCESS method=PayrollApproveForSecondPayCheckT...)</span>
+                <span class="method-start">4745622 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollERLevelExemptionCOTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">4746909 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=PayrollERLevelExemptionCOTest.changeERLevelExemption(j...)</span>
+                <span class="method-start">4746910 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">changeERLevelExemption(QA05)</span>
+                <span class="method-start">4756439 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=changeERLevelExemption status=SUCCESS method=PayrollERLevelExemptionCOTest.changeER...)</span>
+                <span class="method-start">4827610 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollApproveForThirdPayCheckCOTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+<<<<<<< HEAD
+                <span class="method-start">377 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=PayrollRunGridVerificationWATest.verifyPayrollGrid(jav...)</span>
+                <span class="method-start">393 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyPayrollGrid(QA05)</span>
+                <span class="method-start">9276 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=verifyPayrollGrid status=SUCCESS method=PayrollRunGridVerificationWATest.verifyPayr...)</span>
+                <span class="method-start">126577 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollRunIndividualEEGridWATest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">getclass</span>
+                <span class="method-start">127917 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=PayrollRunIndividualEEGridWATest.verifyEEPayrollGrid(j...)</span>
+                <span class="method-start">127918 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyEEPayrollGrid(QA05)</span>
+                <span class="method-start">137283 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=verifyEEPayrollGrid status=SUCCESS method=PayrollRunIndividualEEGridWATest.verifyEE...)</span>
+                <span class="method-start">189218 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollRunGridVerificationWATest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite after">
+                <span class="method-name">closure</span>
+                <span class="method-start">190538 ms</span>
+=======
+                <span class="method-start">4829276 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">Launch_Browser([TestResult name={null} status=CREATED method=PayrollApproveForThirdPayCheckCOTest.approvePayrollThi...)</span>
+                <span class="method-start">4829277 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">approvePayrollThirdPaycheck(QA05)</span>
+                <span class="method-start">4838968 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">getResult([TestResult name=approvePayrollThirdPaycheck status=SUCCESS method=PayrollApproveForThirdPayCheckCOT...)</span>
+                <span class="method-start">4915663 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">uzio.phix.testScripts.PayrollERLevelExemptionCOTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite after">
+                <span class="method-name">closure</span>
+                <span class="method-start">4916880 ms</span>
+>>>>>>> 673e78d3183c83d3fc985c1c356ba4fd7f16dc76
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+</html>
